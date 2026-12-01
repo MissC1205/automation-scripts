@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-02",
+  "collected_at_bj": "2026-12-02T01:22:36.271789+08:00",
+  "last_snapshot_path": "mfm-data/caidao-live/2026-12-02/20261202T012236272122+0800.json",
+  "quality_gate": "RESEARCH_DATA_AVAILABLE",
+  "odds_trend_gate": "PARTIAL_MULTI_SNAPSHOT_COVERAGE",
+  "fixture_pool_integrity": "COMPLETE",
+  "fixture_identity_conflicts": [],
+  "fixture_identity_independently_verified": false,
+  "fixture_sources": {
+    "0": {
+      "status": "SUCCESS",
+      "raw_rows": 15,
+      "date_rows": 11,
+      "provider_id_date_counts": {
+        "20261202": 11,
+        "20261201": 4
+      },
+      "provider_id_unrecognized_rows": 0
+    },
+    "1": {
+      "status": "SUCCESS",
+      "raw_rows": 351,
+      "date_rows": 0,
+      "provider_id_date_counts": {
+        "20261201": 3,
+        "20261130": 6,
+        "20261129": 23,
+        "20261128": 23,
+        "20261127": 10,
+        "20261126": 12,
+        "20261125": 11,
+        "20261124": 11,
+        "20261123": 8,
+        "20261122": 18,
+        "20261121": 22,
+        "20261120": 8,
+        "20261119": 4,
+        "20261118": 4,
+        "20261117": 10
+      },
+      "provider_id_unrecognized_rows": 0
+    }
+  },
+  "betting_gate": "BLOCKED_REQUIRES_OFFICIAL_SP_INDEPENDENT_PROBABILITIES_AND_EV",
+  "coverage": {
+    "fixture_ids": 11,
+    "matches_evaluated": 11,
+    "current_spf_prices": 11,
+    "current_handicap_prices": 11,
+    "reported_handicap_numbers": 11,
+    "detail_objects": 11,
+    "historical_spf_matches_verified": 11,
+    "historical_spf_rows": 13,
+    "historical_spf_single_snapshot_matches": 9,
+    "historical_spf_multi_snapshot_matches": 2,
+    "historical_spf_price_change_matches": 2,
+    "current_spf_matches_latest_history": 11,
+    "current_spf_divergence_or_lag": 0,
+    "source_sp_timestamp_missing": 0,
+    "source_sp_without_update_over_12h": 9,
+    "source_sp_without_update_over_24h": 0,
+    "captured_before_kickoff": 11,
+    "captured_after_kickoff": 0,
+    "prematch_verified_history_snapshots": 11,
+    "third_party_handicap_historical_rows": 0,
+    "verified_official_jc_sp_matches": 0
+  },
+  "match_summary": [
+    {
+      "id": "F20261202001",
+      "number": "周三001",
+      "home": "全北现代",
+      "away": "大阪钢巴",
+      "kickoff_bj": "2026-12-02T18:00:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 2.05,
+        "draw": 3.35,
+        "away": 2.85
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 4.25,
+        "draw": 3.8,
+        "away": 1.56
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.74,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202002",
+      "number": "周三002",
+      "home": "勒沃库森",
+      "away": "莱红牛",
+      "kickoff_bj": "2026-12-03T01:00:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 1.82,
+        "draw": 4.05,
+        "away": 2.92
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 3.15,
+        "draw": 4.21,
+        "away": 1.71
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202003",
+      "number": "周三003",
+      "home": "利物浦",
+      "away": "桑德兰",
+      "kickoff_bj": "2026-12-03T03:30:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 1.18,
+        "draw": 5.35,
+        "away": 9.5
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 1.65,
+        "draw": 3.85,
+        "away": 3.65
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202004",
+      "number": "周三004",
+      "home": "赫尔城",
+      "away": "诺丁汉",
+      "kickoff_bj": "2026-12-03T03:30:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 4.15,
+        "draw": 3.3,
+        "away": 1.68
+      },
+      "hhad_line": 1,
+      "hhad_sp": {
+        "home": 1.88,
+        "draw": 3.35,
+        "away": 3.25
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202005",
+      "number": "周三005",
+      "home": "切尔西",
+      "away": "水晶宫",
+      "kickoff_bj": "2026-12-03T03:30:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 1.41,
+        "draw": 4.3,
+        "away": 5.05
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 2.25,
+        "draw": 3.6,
+        "away": 2.4
+      },
+      "spf_history_rows": 2,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-01T21:16:38+08:00",
+      "source_sp_update_age_hours": 4.1,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202006",
+      "number": "周三006",
+      "home": "曼城",
+      "away": "利兹联",
+      "kickoff_bj": "2026-12-03T03:30:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 1.4,
+        "draw": 4.3,
+        "away": 5.2
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 2.31,
+        "draw": 3.5,
+        "away": 2.38
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202007",
+      "number": "周三007",
+      "home": "法兰克福",
+      "away": "多特蒙德",
+      "kickoff_bj": "2026-12-03T03:45:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 3.2,
+        "draw": 3.86,
+        "away": 1.76
+      },
+      "hhad_line": 1,
+      "hhad_sp": {
+        "home": 1.8,
+        "draw": 3.82,
+        "away": 3.1
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202008",
+      "number": "周三008",
+      "home": "维拉",
+      "away": "埃弗顿",
+      "kickoff_bj": "2026-12-03T04:15:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 1.72,
+        "draw": 3.55,
+        "away": 3.62
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 3.25,
+        "draw": 3.5,
+        "away": 1.83
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202009",
+      "number": "周三009",
+      "home": "布伦特",
+      "away": "阿森纳",
+      "kickoff_bj": "2026-12-03T04:15:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 3.95,
+        "draw": 3.45,
+        "away": 1.68
+      },
+      "hhad_line": 1,
+      "hhad_sp": {
+        "home": 1.86,
+        "draw": 3.4,
+        "away": 3.25
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202010",
+      "number": "周三010",
+      "home": "纽卡斯尔",
+      "away": "曼联",
+      "kickoff_bj": "2026-12-03T04:15:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 2.17,
+        "draw": 3.5,
+        "away": 2.55
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 4.3,
+        "draw": 4.1,
+        "away": 1.51
+      },
+      "spf_history_rows": 2,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-01T15:15:27+08:00",
+      "source_sp_update_age_hours": 10.12,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261202011",
+      "number": "周三011",
+      "home": "巴塞罗那",
+      "away": "马竞",
+      "kickoff_bj": "2026-12-03T04:30:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 1.28,
+        "draw": 5.2,
+        "away": 6.05
+      },
+      "hhad_line": -1,
+      "hhad_sp": {
+        "home": 1.85,
+        "draw": 3.95,
+        "away": 2.9
+      },
+      "spf_history_rows": 1,
+      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+      "last_source_sp_updated_at_bj": "2026-12-01T09:37:32+08:00",
+      "source_sp_update_age_hours": 15.75,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    }
+  ]
+}
