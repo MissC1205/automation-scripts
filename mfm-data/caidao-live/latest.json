@@ -1,7 +1,7 @@
 {
   "format_version": "1.0",
-  "sale_date_bj": "2026-12-03",
-  "collection_started_at_bj": "2026-12-03T07:24:21.308907+08:00",
+  "sale_date_bj": "2026-12-04",
+  "collection_started_at_bj": "2026-12-04T09:59:19.291191+08:00",
   "source_provider": "Caidao 采道 public H5",
   "source_type": "THIRD_PARTY_AGGREGATOR_NOT_OFFICIAL_JC",
   "source_url": "http://zk.bjjckx.com",
@@ -16,18 +16,19 @@
   "fixture_sources": {
     "0": {
       "status": "SUCCESS",
-      "raw_rows": 2,
-      "date_rows": 2,
+      "raw_rows": 10,
+      "date_rows": 10,
       "provider_id_date_counts": {
-        "20261203": 2
+        "20261204": 10
       },
       "provider_id_unrecognized_rows": 0
     },
     "1": {
       "status": "SUCCESS",
-      "raw_rows": 357,
+      "raw_rows": 350,
       "date_rows": 0,
       "provider_id_date_counts": {
+        "20261203": 4,
         "20261202": 11,
         "20261201": 7,
         "20261130": 6,
@@ -41,114 +42,113 @@
         "20261122": 18,
         "20261121": 22,
         "20261120": 8,
-        "20261119": 4,
-        "20261118": 4
+        "20261119": 4
       },
       "provider_id_unrecognized_rows": 0
     }
   },
   "matches": [
     {
-      "match_id": "F20261203002",
-      "jc_number": "周四002",
-      "home": "热刺",
-      "away": "富勒姆",
-      "competition": "英超",
-      "kickoff_bj": "2026-12-04T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-03T07:24:23.760829+08:00",
+      "match_id": "F20261204001",
+      "jc_number": "周五001",
+      "home": "东京FC",
+      "away": "川崎前锋",
+      "competition": "日职",
+      "kickoff_bj": "2026-12-04T17:30:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:22.102677+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.62|3.60|4.10",
-          "rqspfOdds": "2.95|3.45|1.96",
+          "spfOdds": "1.56|3.95|4.10",
+          "rqspfOdds": "2.73|3.50|2.05",
           "concedeNum": -1,
-          "bfOdds": "36.00|7.25|7.75|6.50|13.00|11.00|19.00|30.00|23.00|40.00|80.00|65.00|100.0|300.0|13.00|6.50|12.00|50.00|125.0|13.00|23.00|12.00|65.00|37.00|34.00|200.0|100.0|120.0|650.0|400.0|500.0",
-          "zjqOdds": "13.00|5.25|3.55|3.40|5.15|9.00|16.00|23.00",
-          "bqcOdds": "2.50|15.00|31.00|4.25|6.00|10.00|19.00|15.00|7.50"
+          "bfOdds": "22.00|9.00|9.50|6.00|13.00|10.50|15.00|26.00|19.50|34.00|60.00|45.00|75.00|175.0|21.00|7.50|11.00|38.00|75.00|18.00|27.00|11.50|60.00|32.00|28.00|175.0|90.00|80.00|300.0|300.0|250.0",
+          "zjqOdds": "21.00|7.00|4.15|3.35|4.40|6.75|11.50|16.00",
+          "bqcOdds": "2.30|14.50|30.00|4.30|7.30|11.50|18.00|14.50|7.40"
         },
         "spf": {
-          "home": 1.62,
-          "draw": 3.6,
+          "home": 1.56,
+          "draw": 3.95,
           "away": 4.1
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 2.95,
-          "draw": 3.45,
-          "away": 1.96
+          "home": 2.73,
+          "draw": 3.5,
+          "away": 2.05
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          13.0,
-          5.25,
-          3.55,
-          3.4,
-          5.15,
-          9.0,
-          16.0,
-          23.0
+          21.0,
+          7.0,
+          4.15,
+          3.35,
+          4.4,
+          6.75,
+          11.5,
+          16.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-03T07:24:24.459525+08:00",
+        "retrieved_at_bj": "2026-12-04T09:59:22.854819+08:00",
         "raw_football_fields": {
           "last": {
-            "awayDrawMatchCnt": 2,
+            "awayDrawMatchCnt": 0,
             "awayLossGoalMatchCnt": 4,
-            "awayScoreRatio": "47",
-            "awayWinGoalMatchCnt": 4,
-            "homeDrawMatchCnt": 2,
-            "homeLossGoalMatchCnt": 4,
-            "homeScoreRatio": "47",
+            "awayScoreRatio": "60",
+            "awayWinGoalMatchCnt": 6,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 6,
+            "homeScoreRatio": "40",
             "homeWinGoalMatchCnt": 4,
             "totalLegCnt": 10
           },
           "goalAvg": {
-            "awayGoalAvgCnt": "1.1",
-            "awayGoalAvgCntRatio": "42.3",
-            "homeGoalAvgCnt": "1.5",
-            "homeGoalAvgCntRatio": "57.7",
+            "awayGoalAvgCnt": "1.8",
+            "awayGoalAvgCntRatio": "41.9",
+            "homeGoalAvgCnt": "2.5",
+            "homeGoalAvgCntRatio": "58.1",
             "totalLegCnt": 10
           },
           "lossGoalAvg": {
-            "awayLossGoalAvgCnt": "1.1",
-            "awayLossGoalAvgCntRatio": "55.0",
-            "homeLossGoalAvgCnt": "0.9",
-            "homeLossGoalAvgCntRatio": "45.0",
+            "awayLossGoalAvgCnt": "1.8",
+            "awayLossGoalAvgCntRatio": "81.8",
+            "homeLossGoalAvgCnt": "0.4",
+            "homeLossGoalAvgCntRatio": "18.2",
             "totalLegCnt": 10
           },
           "eachHomeAway": {
-            "awayDrawMatchCnt": 4,
-            "awayLossGoalMatchCnt": 3,
-            "awayScoreRatio": "43",
-            "awayWinGoalMatchCnt": 3,
-            "homeDrawMatchCnt": 2,
-            "homeLossGoalMatchCnt": 3,
-            "homeScoreRatio": "57",
-            "homeWinGoalMatchCnt": 5,
-            "totalLegCnt": 10
-          },
-          "sameHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 6,
-            "awayScoreRatio": "27",
-            "awayWinGoalMatchCnt": 2,
-            "homeDrawMatchCnt": 2,
-            "homeLossGoalMatchCnt": 2,
-            "homeScoreRatio": "67",
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "50",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "70",
             "homeWinGoalMatchCnt": 6,
             "totalLegCnt": 10
           },
-          "eachSameHomeAway": {
-            "awayDrawMatchCnt": 5,
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
             "awayLossGoalMatchCnt": 2,
-            "awayScoreRatio": "47",
-            "awayWinGoalMatchCnt": 3,
-            "homeDrawMatchCnt": 3,
-            "homeLossGoalMatchCnt": 2,
-            "homeScoreRatio": "60",
-            "homeWinGoalMatchCnt": 5,
+            "awayScoreRatio": "80",
+            "awayWinGoalMatchCnt": 8,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 8,
+            "homeScoreRatio": "20",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "60",
+            "awayWinGoalMatchCnt": 6,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "87",
+            "homeWinGoalMatchCnt": 8,
             "totalLegCnt": 10
           }
         },
@@ -199,12 +199,352 @@
             "numeric_leaves": {
               "awayTeamId": 0,
               "homeTeamId": 0,
-              "matchId": 2535434,
-              "sportteryAwayTeamId": 10,
-              "sportteryHomeTeamId": 19,
-              "sportteryMatchId": 2043199,
-              "uniformAwayTeamId": 24,
-              "uniformHomeTeamId": 214
+              "matchId": 2531693,
+              "sportteryAwayTeamId": 553,
+              "sportteryHomeTeamId": 548,
+              "sportteryMatchId": 2043233,
+              "uniformAwayTeamId": 477,
+              "uniformHomeTeamId": 155
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 0,
+            "keys": []
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204001",
+        "match_number": "周五001",
+        "fixture_home": "东京FC",
+        "fixture_away": "川崎前锋",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 1.56,
+            "draw": 3.95,
+            "away": 4.1,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周五001",
+        "provider_home": "东京FC",
+        "provider_away": "川崎前锋",
+        "integer_handicap": "-1",
+        "source_identity_alias_used": false,
+        "source_history_count": 1,
+        "duplicate_timestamps": 0,
+        "history_count": 1,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 1,
+        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+        "history_as_of": "2026-12-03T13:45:29+08:00",
+        "source_sp_update_age_hours": 20.23,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "60",
+            "awayWinGoalMatchCnt": 6,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 6,
+            "homeScoreRatio": "40",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.8",
+            "awayGoalAvgCntRatio": "41.9",
+            "homeGoalAvgCnt": "2.5",
+            "homeGoalAvgCntRatio": "58.1",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.8",
+            "awayLossGoalAvgCntRatio": "81.8",
+            "homeLossGoalAvgCnt": "0.4",
+            "homeLossGoalAvgCntRatio": "18.2",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "50",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "70",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "80",
+            "awayWinGoalMatchCnt": 8,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 8,
+            "homeScoreRatio": "20",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "60",
+            "awayWinGoalMatchCnt": 6,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "87",
+            "homeWinGoalMatchCnt": 8,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204002",
+      "jc_number": "周五002",
+      "home": "比勒费",
+      "away": "德累斯顿",
+      "competition": "德乙",
+      "kickoff_bj": "2026-12-05T01:30:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:23.622970+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "1.66|3.55|3.91",
+          "rqspfOdds": "3.10|3.45|1.90",
+          "concedeNum": -1,
+          "bfOdds": "41.00|7.50|8.00|6.50|13.00|11.00|18.00|29.00|25.00|40.00|80.00|70.00|100.0|300.0|14.00|6.50|12.00|45.00|125.0|13.00|23.00|11.00|60.00|31.00|31.00|250.0|110.0|110.0|550.0|400.0|500.0",
+          "zjqOdds": "14.00|5.50|3.75|3.40|4.85|8.35|15.00|21.00",
+          "bqcOdds": "2.65|14.00|28.00|4.50|5.90|9.00|19.00|14.00|7.00"
+        },
+        "spf": {
+          "home": 1.66,
+          "draw": 3.55,
+          "away": 3.91
+        },
+        "integer_handicap": -1,
+        "handicap_sp": {
+          "home": 3.1,
+          "draw": 3.45,
+          "away": 1.9
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          14.0,
+          5.5,
+          3.75,
+          3.4,
+          4.85,
+          8.35,
+          15.0,
+          21.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:24.631997+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "47",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.6",
+            "awayGoalAvgCntRatio": "51.6",
+            "homeGoalAvgCnt": "1.5",
+            "homeGoalAvgCntRatio": "48.4",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.1",
+            "awayLossGoalAvgCntRatio": "50.0",
+            "homeLossGoalAvgCnt": "1.1",
+            "homeLossGoalAvgCntRatio": "50.0",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "52",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "41",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 9
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "30",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "70",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2554249,
+              "sportteryAwayTeamId": 516,
+              "sportteryHomeTeamId": 138,
+              "sportteryMatchId": 2043234,
+              "uniformAwayTeamId": 479,
+              "uniformHomeTeamId": 259
             },
             "metric_shapes": {
               "eachHomeAway": {
@@ -273,7 +613,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-03 07:09:41",
+        "provider_update_time_raw": "2026-12-04 09:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -282,34 +622,34 @@
       "spf_history": {
         "source_status": 200,
         "source_business_message": "成功",
-        "match_id": "F20261203002",
-        "match_number": "周四002",
-        "fixture_home": "热刺",
-        "fixture_away": "富勒姆",
+        "match_id": "F20261204002",
+        "match_number": "周五002",
+        "fixture_home": "比勒费",
+        "fixture_away": "德累斯顿",
         "source_identity_verified": true,
         "market": "spf",
         "history": [
           {
-            "source_updated_at_bj": "2026-12-02T09:26:38+08:00",
-            "source_time_raw": "2026-12-02 09:26:38",
-            "home": 1.62,
-            "draw": 3.6,
-            "away": 4.1,
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 1.66,
+            "draw": 3.55,
+            "away": 3.91,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
           }
         ],
         "invalid_records": 0,
-        "provider_match_number": "周四002",
-        "provider_home": "热刺",
-        "provider_away": "富勒姆",
+        "provider_match_number": "周五002",
+        "provider_home": "比勒费",
+        "provider_away": "德累斯顿",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
         "source_history_count": 1,
         "duplicate_timestamps": 0,
         "history_count": 1,
-        "earliest_source_updated_at_bj": "2026-12-02T09:26:38+08:00",
-        "latest_source_updated_at_bj": "2026-12-02T09:26:38+08:00",
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
@@ -317,8 +657,8 @@
         "history_spf_valid": true,
         "history_spf_quote_count": 1,
         "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2026-12-02T09:26:38+08:00",
-        "source_sp_update_age_hours": 21.96,
+        "history_as_of": "2026-12-03T13:45:29+08:00",
+        "source_sp_update_age_hours": 20.23,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -338,24 +678,841 @@
             "totalLegCnt": 10
           },
           "goalAvg": {
-            "awayGoalAvgCnt": "1.1",
-            "awayGoalAvgCntRatio": "42.3",
+            "awayGoalAvgCnt": "1.6",
+            "awayGoalAvgCntRatio": "51.6",
             "homeGoalAvgCnt": "1.5",
-            "homeGoalAvgCntRatio": "57.7",
+            "homeGoalAvgCntRatio": "48.4",
             "totalLegCnt": 10
           },
           "lossGoalAvg": {
             "awayLossGoalAvgCnt": "1.1",
-            "awayLossGoalAvgCntRatio": "55.0",
-            "homeLossGoalAvgCnt": "0.9",
-            "homeLossGoalAvgCntRatio": "45.0",
+            "awayLossGoalAvgCntRatio": "50.0",
+            "homeLossGoalAvgCnt": "1.1",
+            "homeLossGoalAvgCntRatio": "50.0",
             "totalLegCnt": 10
           },
           "eachHomeAway": {
-            "awayDrawMatchCnt": 4,
+            "awayDrawMatchCnt": 2,
             "awayLossGoalMatchCnt": 3,
-            "awayScoreRatio": "43",
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "52",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "41",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 9
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "30",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "70",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204003",
+      "jc_number": "周五003",
+      "home": "莫尔德",
+      "away": "维京",
+      "competition": "挪超",
+      "kickoff_bj": "2026-12-05T02:00:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:25.653084+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "3.32|4.45|1.63",
+          "rqspfOdds": "1.93|3.90|2.75",
+          "concedeNum": 1,
+          "bfOdds": "21.00|29.00|35.00|12.00|50.00|22.00|16.00|100.0|50.00|45.00|350.0|100.0|100.0|55.00|55.00|11.00|10.00|19.00|9.50|20.00|16.00|8.30|20.00|11.00|11.00|30.00|18.00|18.00|65.00|36.00|40.00",
+          "zjqOdds": "55.00|13.50|6.85|4.30|4.20|4.60|6.35|5.85",
+          "bqcOdds": "5.70|13.00|15.00|10.00|9.35|5.00|23.00|13.00|2.45"
+        },
+        "spf": {
+          "home": 3.32,
+          "draw": 4.45,
+          "away": 1.63
+        },
+        "integer_handicap": 1,
+        "handicap_sp": {
+          "home": 1.93,
+          "draw": 3.9,
+          "away": 2.75
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          55.0,
+          13.5,
+          6.85,
+          4.3,
+          4.2,
+          4.6,
+          6.35,
+          5.85
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:26.481291+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "37",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "3.0",
+            "awayGoalAvgCntRatio": "49.2",
+            "homeGoalAvgCnt": "3.1",
+            "homeGoalAvgCntRatio": "50.8",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.1",
+            "awayLossGoalAvgCntRatio": "50.0",
+            "homeLossGoalAvgCnt": "2.1",
+            "homeLossGoalAvgCntRatio": "50.0",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
             "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "63",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2473201,
+              "sportteryAwayTeamId": 613,
+              "sportteryHomeTeamId": 330,
+              "sportteryMatchId": 2043235,
+              "uniformAwayTeamId": 336,
+              "uniformHomeTeamId": 467
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204003",
+        "match_number": "周五003",
+        "fixture_home": "莫尔德",
+        "fixture_away": "维京",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 3.24,
+            "draw": 4.45,
+            "away": 1.65,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-03T21:19:16+08:00",
+            "source_time_raw": "2026-12-03 21:19:16",
+            "home": 3.32,
+            "draw": 4.45,
+            "away": 1.63,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周五003",
+        "provider_home": "莫尔德",
+        "provider_away": "维京",
+        "integer_handicap": "+1",
+        "source_identity_alias_used": false,
+        "source_history_count": 2,
+        "duplicate_timestamps": 0,
+        "history_count": 2,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T21:19:16+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2026-12-03T21:19:16+08:00",
+        "source_sp_update_age_hours": 12.67,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "37",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "3.0",
+            "awayGoalAvgCntRatio": "49.2",
+            "homeGoalAvgCnt": "3.1",
+            "homeGoalAvgCntRatio": "50.8",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.1",
+            "awayLossGoalAvgCntRatio": "50.0",
+            "homeLossGoalAvgCnt": "2.1",
+            "homeLossGoalAvgCntRatio": "50.0",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "63",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204004",
+      "jc_number": "周五004",
+      "home": "特尔斯达",
+      "away": "格罗宁根",
+      "competition": "荷甲",
+      "kickoff_bj": "2026-12-05T03:00:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:27.244874+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "2.81|3.70|1.95",
+          "rqspfOdds": "1.62|3.90|3.76",
+          "concedeNum": 1,
+          "bfOdds": "50.00|12.00|16.00|8.50|30.00|18.00|18.00|75.00|50.00|60.00|300.0|150.0|175.0|160.0|22.00|8.00|10.00|28.00|30.00|11.00|12.00|7.00|20.00|13.00|16.00|45.00|30.00|40.00|100.0|85.00|95.00",
+          "zjqOdds": "22.00|6.80|4.25|3.60|4.40|6.50|11.00|13.00",
+          "bqcOdds": "4.60|14.50|22.00|7.50|6.40|4.40|26.00|14.50|3.35"
+        },
+        "spf": {
+          "home": 2.81,
+          "draw": 3.7,
+          "away": 1.95
+        },
+        "integer_handicap": 1,
+        "handicap_sp": {
+          "home": 1.62,
+          "draw": 3.9,
+          "away": 3.76
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          22.0,
+          6.8,
+          4.25,
+          3.6,
+          4.4,
+          6.5,
+          11.0,
+          13.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:28.020065+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "83",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "8",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 4
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "2.0",
+            "awayGoalAvgCntRatio": "58.8",
+            "homeGoalAvgCnt": "1.4",
+            "homeGoalAvgCntRatio": "41.2",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.2",
+            "awayLossGoalAvgCntRatio": "52.4",
+            "homeLossGoalAvgCnt": "2.0",
+            "homeLossGoalAvgCntRatio": "47.6",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "30",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 6,
+            "homeScoreRatio": "20",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "67",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "17",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 2
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "37",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 4
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2528141,
+              "sportteryAwayTeamId": 246,
+              "sportteryHomeTeamId": 1475,
+              "sportteryMatchId": 2043236,
+              "uniformAwayTeamId": 286,
+              "uniformHomeTeamId": 487
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 4,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204004",
+        "match_number": "周五004",
+        "fixture_home": "特尔斯达",
+        "fixture_away": "格罗宁根",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 2.73,
+            "draw": 3.7,
+            "away": 1.99,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-03T18:37:11+08:00",
+            "source_time_raw": "2026-12-03 18:37:11",
+            "home": 2.81,
+            "draw": 3.7,
+            "away": 1.95,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周五004",
+        "provider_home": "特尔斯达",
+        "provider_away": "格罗宁根",
+        "integer_handicap": "+1",
+        "source_identity_alias_used": false,
+        "source_history_count": 2,
+        "duplicate_timestamps": 0,
+        "history_count": 2,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T18:37:11+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2026-12-03T18:37:11+08:00",
+        "source_sp_update_age_hours": 15.37,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "83",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "8",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 4
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "2.0",
+            "awayGoalAvgCntRatio": "58.8",
+            "homeGoalAvgCnt": "1.4",
+            "homeGoalAvgCntRatio": "41.2",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.2",
+            "awayLossGoalAvgCntRatio": "52.4",
+            "homeLossGoalAvgCnt": "2.0",
+            "homeLossGoalAvgCntRatio": "47.6",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "30",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 6,
+            "homeScoreRatio": "20",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "67",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "17",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 2
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "37",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204005",
+      "jc_number": "周五005",
+      "home": "奥斯",
+      "away": "阿尔梅勒",
+      "competition": "荷乙",
+      "kickoff_bj": "2026-12-05T03:00:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:28.826127+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "4.45|4.18|1.48",
+          "rqspfOdds": "2.20|3.60|2.46",
+          "concedeNum": 1,
+          "bfOdds": "60.00|20.00|29.00|13.00|60.00|32.00|27.00|150.0|85.00|75.00|450.0|250.0|250.0|110.0|26.00|8.50|12.00|33.00|18.00|10.50|9.25|6.50|13.00|9.50|14.50|23.00|17.00|28.00|40.00|35.00|50.00",
+          "zjqOdds": "26.00|8.00|4.55|3.50|4.20|6.20|9.70|12.00",
+          "bqcOdds": "7.70|16.00|19.00|11.50|7.65|4.55|31.00|16.00|2.10"
+        },
+        "spf": {
+          "home": 4.45,
+          "draw": 4.18,
+          "away": 1.48
+        },
+        "integer_handicap": 1,
+        "handicap_sp": {
+          "home": 2.2,
+          "draw": 3.6,
+          "away": 2.46
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          26.0,
+          8.0,
+          4.55,
+          3.5,
+          4.2,
+          6.2,
+          9.7,
+          12.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:29.588257+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "100",
+            "awayWinGoalMatchCnt": 10,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 10,
+            "homeScoreRatio": "0",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "2.4",
+            "awayGoalAvgCntRatio": "58.5",
+            "homeGoalAvgCnt": "1.7",
+            "homeGoalAvgCntRatio": "41.5",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.2",
+            "awayLossGoalAvgCntRatio": "44.4",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "55.6",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "70",
+            "awayWinGoalMatchCnt": 7,
             "homeDrawMatchCnt": 2,
             "homeLossGoalMatchCnt": 3,
             "homeScoreRatio": "57",
@@ -363,21 +1520,1624 @@
             "totalLegCnt": 10
           },
           "sameHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 6,
-            "awayScoreRatio": "27",
-            "awayWinGoalMatchCnt": 2,
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "70",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 7,
+            "homeScoreRatio": "30",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "63",
+            "awayWinGoalMatchCnt": 6,
             "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "77",
+            "homeWinGoalMatchCnt": 7,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2528425,
+              "sportteryAwayTeamId": 1472,
+              "sportteryHomeTeamId": 545,
+              "sportteryMatchId": 2043237,
+              "uniformAwayTeamId": 525,
+              "uniformHomeTeamId": 527
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": false,
+            "type": "NoneType",
+            "parsed_type": "NoneType"
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:01",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": false,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204005",
+        "match_number": "周五005",
+        "fixture_home": "奥斯",
+        "fixture_away": "阿尔梅勒",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 4.45,
+            "draw": 4.18,
+            "away": 1.48,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周五005",
+        "provider_home": "奥斯",
+        "provider_away": "阿尔梅勒",
+        "integer_handicap": "+1",
+        "source_identity_alias_used": false,
+        "source_history_count": 1,
+        "duplicate_timestamps": 0,
+        "history_count": 1,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 1,
+        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+        "history_as_of": "2026-12-03T13:45:29+08:00",
+        "source_sp_update_age_hours": 20.23,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "100",
+            "awayWinGoalMatchCnt": 10,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 10,
+            "homeScoreRatio": "0",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "2.4",
+            "awayGoalAvgCntRatio": "58.5",
+            "homeGoalAvgCnt": "1.7",
+            "homeGoalAvgCntRatio": "41.5",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.2",
+            "awayLossGoalAvgCntRatio": "44.4",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "55.6",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "70",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "57",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "70",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 7,
+            "homeScoreRatio": "30",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "63",
+            "awayWinGoalMatchCnt": 6,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "77",
+            "homeWinGoalMatchCnt": 7,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204006",
+      "jc_number": "周五006",
+      "home": "拜仁",
+      "away": "帕德博恩",
+      "competition": "德甲",
+      "kickoff_bj": "2026-12-05T03:30:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:30.351213+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "||",
+          "rqspfOdds": "1.81|4.35|2.80",
+          "concedeNum": -2,
+          "bfOdds": "5.00|15.00|8.50|10.00|7.50|8.00|20.00|9.00|10.00|23.00|12.00|14.00|31.00|300.0|51.00|17.50|22.00|60.00|250.0|65.00|140.0|41.00|450.0|140.0|80.00|800.0|500.0|300.0|1000|1000|800.0",
+          "zjqOdds": "51.00|14.00|7.00|4.35|4.00|4.90|6.75|5.30",
+          "bqcOdds": "1.27|30.00|85.00|4.50|17.00|37.00|21.00|30.00|30.00"
+        },
+        "spf": null,
+        "integer_handicap": -2,
+        "handicap_sp": {
+          "home": 1.81,
+          "draw": 4.35,
+          "away": 2.8
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          51.0,
+          14.0,
+          7.0,
+          4.35,
+          4.0,
+          4.9,
+          6.75,
+          5.3
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:31.104783+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "0",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "100",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 5
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.8",
+            "awayGoalAvgCntRatio": "41.9",
+            "homeGoalAvgCnt": "2.5",
+            "homeGoalAvgCntRatio": "58.1",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.3",
+            "awayLossGoalAvgCntRatio": "54.2",
+            "homeLossGoalAvgCnt": "1.1",
+            "homeLossGoalAvgCntRatio": "45.8",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "50",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "63",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "0",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "100",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 2
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "80",
+            "homeWinGoalMatchCnt": 7,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 5
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2554033,
+              "sportteryAwayTeamId": 169,
+              "sportteryHomeTeamId": 137,
+              "sportteryMatchId": 2043238,
+              "uniformAwayTeamId": 352,
+              "uniformHomeTeamId": 197
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:01",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 5,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204006",
+        "match_number": "周五006",
+        "fixture_home": "拜仁",
+        "fixture_away": "帕德博恩",
+        "source_identity_verified": true,
+        "market": "",
+        "history": [],
+        "invalid_records": 0,
+        "provider_match_number": "周五006",
+        "provider_home": "拜仁",
+        "provider_away": "帕德博恩",
+        "integer_handicap": "-2",
+        "source_identity_alias_used": false,
+        "source_history_count": 0,
+        "duplicate_timestamps": 0,
+        "history_count": 0,
+        "verified_for_model_use": false,
+        "reason": "INCOMPLETE_OR_UNVERIFIED_SOURCE_SP_HISTORY"
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": false,
+        "history_spf_quote_count": 0,
+        "spf_history_trend_status": "UNVERIFIED_OR_MISSING",
+        "history_as_of": null,
+        "source_sp_update_age_hours": null,
+        "true_prematch_snapshot": false,
+        "current_sp_vs_latest_history": "UNTESTED",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "0",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "100",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 5
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.8",
+            "awayGoalAvgCntRatio": "41.9",
+            "homeGoalAvgCnt": "2.5",
+            "homeGoalAvgCntRatio": "58.1",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.3",
+            "awayLossGoalAvgCntRatio": "54.2",
+            "homeLossGoalAvgCnt": "1.1",
+            "homeLossGoalAvgCntRatio": "45.8",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "50",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "63",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "0",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "100",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 2
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "80",
+            "homeWinGoalMatchCnt": 7,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204007",
+      "jc_number": "周五007",
+      "home": "博洛尼亚",
+      "away": "罗马",
+      "competition": "意甲",
+      "kickoff_bj": "2026-12-05T03:45:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:31.861286+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "4.70|3.85|1.50",
+          "rqspfOdds": "2.14|3.35|2.68",
+          "concedeNum": 1,
+          "bfOdds": "200.0|12.50|25.00|12.00|75.00|40.00|35.00|300.0|175.0|175.0|750.0|550.0|550.0|350.0|15.00|7.00|13.00|60.00|35.00|7.00|7.00|6.50|10.50|10.50|19.00|24.00|24.00|50.00|60.00|60.00|100.0",
+          "zjqOdds": "15.00|5.55|3.80|3.45|5.00|8.00|13.00|19.00",
+          "bqcOdds": "8.50|16.00|22.00|10.50|6.50|4.50|35.00|16.00|2.15"
+        },
+        "spf": {
+          "home": 4.7,
+          "draw": 3.85,
+          "away": 1.5
+        },
+        "integer_handicap": 1,
+        "handicap_sp": {
+          "home": 2.14,
+          "draw": 3.35,
+          "away": 2.68
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          15.0,
+          5.55,
+          3.8,
+          3.45,
+          5.0,
+          8.0,
+          13.0,
+          19.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:32.636493+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "43",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "3.4",
+            "awayGoalAvgCntRatio": "69.4",
+            "homeGoalAvgCnt": "1.5",
+            "homeGoalAvgCntRatio": "30.6",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.3",
+            "awayLossGoalAvgCntRatio": "54.2",
+            "homeLossGoalAvgCnt": "1.1",
+            "homeLossGoalAvgCntRatio": "45.8",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "77",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 3,
             "homeLossGoalMatchCnt": 2,
-            "homeScoreRatio": "67",
-            "homeWinGoalMatchCnt": 6,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "43",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
             "totalLegCnt": 10
           },
           "eachSameHomeAway": {
             "awayDrawMatchCnt": 5,
-            "awayLossGoalMatchCnt": 2,
-            "awayScoreRatio": "47",
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "53",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2527110,
+              "sportteryAwayTeamId": 132,
+              "sportteryHomeTeamId": 118,
+              "sportteryMatchId": 2043239,
+              "uniformAwayTeamId": 541,
+              "uniformHomeTeamId": 124
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:01",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204007",
+        "match_number": "周五007",
+        "fixture_home": "博洛尼亚",
+        "fixture_away": "罗马",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 4.5,
+            "draw": 3.8,
+            "away": 1.53,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-03T18:31:54+08:00",
+            "source_time_raw": "2026-12-03 18:31:54",
+            "home": 4.7,
+            "draw": 3.85,
+            "away": 1.5,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周五007",
+        "provider_home": "博洛尼亚",
+        "provider_away": "罗马",
+        "integer_handicap": "+1",
+        "source_identity_alias_used": false,
+        "source_history_count": 2,
+        "duplicate_timestamps": 0,
+        "history_count": 2,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T18:31:54+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2026-12-03T18:31:54+08:00",
+        "source_sp_update_age_hours": 15.46,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "43",
             "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "3.4",
+            "awayGoalAvgCntRatio": "69.4",
+            "homeGoalAvgCnt": "1.5",
+            "homeGoalAvgCntRatio": "30.6",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.3",
+            "awayLossGoalAvgCntRatio": "54.2",
+            "homeLossGoalAvgCnt": "1.1",
+            "homeLossGoalAvgCntRatio": "45.8",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "77",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "43",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 5,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "53",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204008",
+      "jc_number": "周五008",
+      "home": "图卢兹",
+      "away": "巴黎圣曼",
+      "competition": "法甲",
+      "kickoff_bj": "2026-12-05T03:45:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:33.388537+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "5.40|4.70|1.35",
+          "rqspfOdds": "2.60|3.75|2.05",
+          "concedeNum": 1,
+          "bfOdds": "85.00|19.00|30.00|13.00|90.00|35.00|30.00|250.0|100.0|100.0|500.0|400.0|350.0|200.0|27.00|9.50|12.00|38.00|15.00|10.00|8.50|6.75|11.00|9.50|14.00|18.50|16.00|27.00|41.00|35.00|60.00",
+          "zjqOdds": "27.00|7.85|4.60|3.55|4.30|6.05|9.50|11.50",
+          "bqcOdds": "9.25|17.00|18.00|13.50|8.00|4.30|36.00|17.00|1.95"
+        },
+        "spf": {
+          "home": 5.4,
+          "draw": 4.7,
+          "away": 1.35
+        },
+        "integer_handicap": 1,
+        "handicap_sp": {
+          "home": 2.6,
+          "draw": 3.75,
+          "away": 2.05
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          27.0,
+          7.85,
+          4.6,
+          3.55,
+          4.3,
+          6.05,
+          9.5,
+          11.5
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:34.144135+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "83",
+            "awayWinGoalMatchCnt": 8,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 8,
+            "homeScoreRatio": "13",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "3.2",
+            "awayGoalAvgCntRatio": "62.7",
+            "homeGoalAvgCnt": "1.9",
+            "homeGoalAvgCntRatio": "37.3",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.0",
+            "awayLossGoalAvgCntRatio": "40.0",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "60.0",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "93",
+            "awayWinGoalMatchCnt": 9,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "53",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "77",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 7,
+            "homeScoreRatio": "17",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "77",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2529161,
+              "sportteryAwayTeamId": 187,
+              "sportteryHomeTeamId": 192,
+              "sportteryMatchId": 2043240,
+              "uniformAwayTeamId": 178,
+              "uniformHomeTeamId": 227
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:01",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204008",
+        "match_number": "周五008",
+        "fixture_home": "图卢兹",
+        "fixture_away": "巴黎圣曼",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 5.12,
+            "draw": 4.55,
+            "away": 1.38,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-03T18:34:01+08:00",
+            "source_time_raw": "2026-12-03 18:34:01",
+            "home": 5.4,
+            "draw": 4.7,
+            "away": 1.35,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周五008",
+        "provider_home": "图卢兹",
+        "provider_away": "巴黎圣曼",
+        "integer_handicap": "+1",
+        "source_identity_alias_used": false,
+        "source_history_count": 2,
+        "duplicate_timestamps": 0,
+        "history_count": 2,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T18:34:01+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2026-12-03T18:34:01+08:00",
+        "source_sp_update_age_hours": 15.43,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "83",
+            "awayWinGoalMatchCnt": 8,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 8,
+            "homeScoreRatio": "13",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "3.2",
+            "awayGoalAvgCntRatio": "62.7",
+            "homeGoalAvgCnt": "1.9",
+            "homeGoalAvgCntRatio": "37.3",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.0",
+            "awayLossGoalAvgCntRatio": "40.0",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "60.0",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "93",
+            "awayWinGoalMatchCnt": 9,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "53",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "77",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 7,
+            "homeScoreRatio": "17",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "77",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20261204009",
+      "jc_number": "周五009",
+      "home": "谢菲联",
+      "away": "西汉姆联",
+      "competition": "英冠",
+      "kickoff_bj": "2026-12-05T04:00:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:34.901757+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "3.17|3.30|1.92",
+          "rqspfOdds": "1.64|3.65|3.91",
+          "concedeNum": 1,
+          "bfOdds": "90.00|10.00|15.00|8.75|38.00|26.00|28.00|125.0|70.00|100.0|450.0|300.0|350.0|375.0|12.50|5.85|11.00|50.00|55.00|7.50|9.50|7.00|18.00|14.00|21.00|55.00|36.00|55.00|150.0|100.0|150.0",
+          "zjqOdds": "12.50|5.25|3.60|3.40|5.00|8.70|17.00|26.00",
+          "bqcOdds": "5.50|13.00|20.50|7.50|6.00|4.90|26.00|13.00|3.05"
+        },
+        "spf": {
+          "home": 3.17,
+          "draw": 3.3,
+          "away": 1.92
+        },
+        "integer_handicap": 1,
+        "handicap_sp": {
+          "home": 1.64,
+          "draw": 3.65,
+          "away": 3.91
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          12.5,
+          5.25,
+          3.6,
+          3.4,
+          5.0,
+          8.7,
+          17.0,
+          26.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2026-12-04T09:59:35.935677+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "29",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 7
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.7",
+            "awayGoalAvgCntRatio": "48.6",
+            "homeGoalAvgCnt": "1.8",
+            "homeGoalAvgCntRatio": "51.4",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.4",
+            "awayLossGoalAvgCntRatio": "58.3",
+            "homeLossGoalAvgCnt": "1.0",
+            "homeLossGoalAvgCntRatio": "41.7",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "44",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "44",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 3
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 7
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2541386,
+              "sportteryAwayTeamId": 62,
+              "sportteryHomeTeamId": 58,
+              "sportteryMatchId": 2043241,
+              "uniformAwayTeamId": 509,
+              "uniformHomeTeamId": 355
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2026-12-04 09:33:01",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 7,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20261204009",
+        "match_number": "周五009",
+        "fixture_home": "谢菲联",
+        "fixture_away": "西汉姆联",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 3.17,
+            "draw": 3.3,
+            "away": 1.92,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周五009",
+        "provider_home": "谢菲联",
+        "provider_away": "西汉姆联",
+        "integer_handicap": "+1",
+        "source_identity_alias_used": false,
+        "source_history_count": 1,
+        "duplicate_timestamps": 0,
+        "history_count": 1,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 1,
+        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
+        "history_as_of": "2026-12-03T13:45:29+08:00",
+        "source_sp_update_age_hours": 20.23,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "29",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 7
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.7",
+            "awayGoalAvgCntRatio": "48.6",
+            "homeGoalAvgCnt": "1.8",
+            "homeGoalAvgCntRatio": "51.4",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.4",
+            "awayLossGoalAvgCntRatio": "58.3",
+            "homeLossGoalAvgCnt": "1.0",
+            "homeLossGoalAvgCntRatio": "41.7",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "44",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "44",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 3
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 4,
             "homeDrawMatchCnt": 3,
             "homeLossGoalMatchCnt": 2,
             "homeScoreRatio": "60",
@@ -393,106 +3153,106 @@
       }
     },
     {
-      "match_id": "F20261203003",
-      "jc_number": "周四003",
-      "home": "尤文图斯",
-      "away": "萨索洛",
-      "competition": "意大利杯",
-      "kickoff_bj": "2026-12-04T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-03T07:24:25.190859+08:00",
+      "match_id": "F20261204010",
+      "jc_number": "周五010",
+      "home": "阿拉维斯",
+      "away": "西班牙人",
+      "competition": "西甲",
+      "kickoff_bj": "2026-12-05T04:00:00+08:00",
+      "snapshot_captured_at_bj": "2026-12-04T09:59:36.692503+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.24|5.00|7.50",
-          "rqspfOdds": "1.79|3.75|3.18",
+          "spfOdds": "1.75|3.18|3.95",
+          "rqspfOdds": "3.56|3.30|1.80",
           "concedeNum": -1,
-          "bfOdds": "17.00|7.00|6.40|7.00|7.75|9.00|19.00|13.00|15.00|35.00|29.00|35.00|75.00|500.0|20.00|8.50|16.00|75.00|350.0|21.00|50.00|18.00|200.0|75.00|60.00|550.0|400.0|350.0|1000|850.0|750.0",
-          "zjqOdds": "20.00|6.40|4.05|3.50|4.60|7.00|11.50|15.00",
-          "bqcOdds": "1.75|20.00|60.00|3.70|8.00|18.00|23.00|20.00|14.00"
+          "bfOdds": "75.00|6.20|7.50|7.00|14.00|14.00|25.00|35.00|35.00|70.00|100.0|100.0|200.0|350.0|10.00|5.50|12.50|65.00|200.0|9.50|19.00|11.00|60.00|35.00|40.00|200.0|150.0|150.0|500.0|400.0|400.0",
+          "zjqOdds": "10.00|4.30|3.15|3.65|5.75|11.50|23.00|38.00",
+          "bqcOdds": "3.00|15.00|30.00|4.40|4.85|8.25|22.00|15.00|6.50"
         },
         "spf": {
-          "home": 1.24,
-          "draw": 5.0,
-          "away": 7.5
+          "home": 1.75,
+          "draw": 3.18,
+          "away": 3.95
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 1.79,
-          "draw": 3.75,
-          "away": 3.18
+          "home": 3.56,
+          "draw": 3.3,
+          "away": 1.8
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          20.0,
-          6.4,
-          4.05,
-          3.5,
-          4.6,
-          7.0,
+          10.0,
+          4.3,
+          3.15,
+          3.65,
+          5.75,
           11.5,
-          15.0
+          23.0,
+          38.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-03T07:24:25.669795+08:00",
+        "retrieved_at_bj": "2026-12-04T09:59:37.446108+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 1,
-            "awayLossGoalMatchCnt": 5,
-            "awayScoreRatio": "43",
-            "awayWinGoalMatchCnt": 4,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 5,
             "homeDrawMatchCnt": 1,
-            "homeLossGoalMatchCnt": 4,
-            "homeScoreRatio": "53",
-            "homeWinGoalMatchCnt": 5,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 4,
             "totalLegCnt": 10
           },
           "goalAvg": {
-            "awayGoalAvgCnt": "1.1",
-            "awayGoalAvgCntRatio": "37.9",
-            "homeGoalAvgCnt": "1.8",
-            "homeGoalAvgCntRatio": "62.1",
+            "awayGoalAvgCnt": "0.8",
+            "awayGoalAvgCntRatio": "32.0",
+            "homeGoalAvgCnt": "1.7",
+            "homeGoalAvgCntRatio": "68.0",
             "totalLegCnt": 10
           },
           "lossGoalAvg": {
-            "awayLossGoalAvgCnt": "2.6",
-            "awayLossGoalAvgCntRatio": "65.0",
+            "awayLossGoalAvgCnt": "1.1",
+            "awayLossGoalAvgCntRatio": "44.0",
             "homeLossGoalAvgCnt": "1.4",
-            "homeLossGoalAvgCntRatio": "35.0",
+            "homeLossGoalAvgCntRatio": "56.0",
             "totalLegCnt": 10
           },
           "eachHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 7,
-            "awayScoreRatio": "17",
-            "awayWinGoalMatchCnt": 1,
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "33",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "42",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "54",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 8
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
             "homeDrawMatchCnt": 2,
             "homeLossGoalMatchCnt": 3,
             "homeScoreRatio": "57",
             "homeWinGoalMatchCnt": 5,
-            "totalLegCnt": 10
-          },
-          "sameHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 7,
-            "awayScoreRatio": "17",
-            "awayWinGoalMatchCnt": 1,
-            "homeDrawMatchCnt": 2,
-            "homeLossGoalMatchCnt": 1,
-            "homeScoreRatio": "77",
-            "homeWinGoalMatchCnt": 7,
-            "totalLegCnt": 10
-          },
-          "eachSameHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 8,
-            "awayScoreRatio": "7",
-            "awayWinGoalMatchCnt": 0,
-            "homeDrawMatchCnt": 2,
-            "homeLossGoalMatchCnt": 2,
-            "homeScoreRatio": "67",
-            "homeWinGoalMatchCnt": 6,
             "totalLegCnt": 10
           }
         },
@@ -543,12 +3303,12 @@
             "numeric_leaves": {
               "awayTeamId": 0,
               "homeTeamId": 0,
-              "matchId": 2542669,
-              "sportteryAwayTeamId": 1509,
-              "sportteryHomeTeamId": 124,
-              "sportteryMatchId": 2043200,
-              "uniformAwayTeamId": 132,
-              "uniformHomeTeamId": 293
+              "matchId": 2549461,
+              "sportteryAwayTeamId": 510,
+              "sportteryHomeTeamId": 171,
+              "sportteryMatchId": 2043242,
+              "uniformAwayTeamId": 244,
+              "uniformHomeTeamId": 219
             },
             "metric_shapes": {
               "eachHomeAway": {
@@ -617,7 +3377,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-03 07:09:42",
+        "provider_update_time_raw": "2026-12-04 09:33:01",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -626,43 +3386,52 @@
       "spf_history": {
         "source_status": 200,
         "source_business_message": "成功",
-        "match_id": "F20261203003",
-        "match_number": "周四003",
-        "fixture_home": "尤文图斯",
-        "fixture_away": "萨索洛",
+        "match_id": "F20261204010",
+        "match_number": "周五010",
+        "fixture_home": "阿拉维斯",
+        "fixture_away": "西班牙人",
         "source_identity_verified": true,
         "market": "spf",
         "history": [
           {
-            "source_updated_at_bj": "2026-12-02T09:26:38+08:00",
-            "source_time_raw": "2026-12-02 09:26:38",
-            "home": 1.24,
-            "draw": 5.0,
-            "away": 7.5,
+            "source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+            "source_time_raw": "2026-12-03 13:45:29",
+            "home": 1.75,
+            "draw": 3.25,
+            "away": 3.85,
             "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-03T21:36:20+08:00",
+            "source_time_raw": "2026-12-03 21:36:20",
+            "home": 1.75,
+            "draw": 3.18,
+            "away": 3.95,
+            "source_odds_flag": "0|-1|1",
             "provider_num": ""
           }
         ],
         "invalid_records": 0,
-        "provider_match_number": "周四003",
-        "provider_home": "尤文图斯",
-        "provider_away": "萨索洛",
+        "provider_match_number": "周五010",
+        "provider_home": "阿拉维斯",
+        "provider_away": "西班牙人",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 2,
         "duplicate_timestamps": 0,
-        "history_count": 1,
-        "earliest_source_updated_at_bj": "2026-12-02T09:26:38+08:00",
-        "latest_source_updated_at_bj": "2026-12-02T09:26:38+08:00",
+        "history_count": 2,
+        "earliest_source_updated_at_bj": "2026-12-03T13:45:29+08:00",
+        "latest_source_updated_at_bj": "2026-12-03T21:36:20+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2026-12-02T09:26:38+08:00",
-        "source_sp_update_age_hours": 21.96,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2026-12-03T21:36:20+08:00",
+        "source_sp_update_age_hours": 12.39,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -672,60 +3441,60 @@
         "usable_as_third_party_research_inputs": {
           "last": {
             "awayDrawMatchCnt": 1,
-            "awayLossGoalMatchCnt": 5,
-            "awayScoreRatio": "43",
-            "awayWinGoalMatchCnt": 4,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 5,
             "homeDrawMatchCnt": 1,
-            "homeLossGoalMatchCnt": 4,
-            "homeScoreRatio": "53",
-            "homeWinGoalMatchCnt": 5,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 4,
             "totalLegCnt": 10
           },
           "goalAvg": {
-            "awayGoalAvgCnt": "1.1",
-            "awayGoalAvgCntRatio": "37.9",
-            "homeGoalAvgCnt": "1.8",
-            "homeGoalAvgCntRatio": "62.1",
+            "awayGoalAvgCnt": "0.8",
+            "awayGoalAvgCntRatio": "32.0",
+            "homeGoalAvgCnt": "1.7",
+            "homeGoalAvgCntRatio": "68.0",
             "totalLegCnt": 10
           },
           "lossGoalAvg": {
-            "awayLossGoalAvgCnt": "2.6",
-            "awayLossGoalAvgCntRatio": "65.0",
+            "awayLossGoalAvgCnt": "1.1",
+            "awayLossGoalAvgCntRatio": "44.0",
             "homeLossGoalAvgCnt": "1.4",
-            "homeLossGoalAvgCntRatio": "35.0",
+            "homeLossGoalAvgCntRatio": "56.0",
             "totalLegCnt": 10
           },
           "eachHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 7,
-            "awayScoreRatio": "17",
-            "awayWinGoalMatchCnt": 1,
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "33",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "42",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "54",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 8
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
             "homeDrawMatchCnt": 2,
             "homeLossGoalMatchCnt": 3,
             "homeScoreRatio": "57",
             "homeWinGoalMatchCnt": 5,
-            "totalLegCnt": 10
-          },
-          "sameHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 7,
-            "awayScoreRatio": "17",
-            "awayWinGoalMatchCnt": 1,
-            "homeDrawMatchCnt": 2,
-            "homeLossGoalMatchCnt": 1,
-            "homeScoreRatio": "77",
-            "homeWinGoalMatchCnt": 7,
-            "totalLegCnt": 10
-          },
-          "eachSameHomeAway": {
-            "awayDrawMatchCnt": 2,
-            "awayLossGoalMatchCnt": 8,
-            "awayScoreRatio": "7",
-            "awayWinGoalMatchCnt": 0,
-            "homeDrawMatchCnt": 2,
-            "homeLossGoalMatchCnt": 2,
-            "homeScoreRatio": "67",
-            "homeWinGoalMatchCnt": 6,
             "totalLegCnt": 10
           }
         },
@@ -738,32 +3507,32 @@
     }
   ],
   "coverage": {
-    "fixture_ids": 2,
-    "matches_evaluated": 2,
-    "current_spf_prices": 2,
-    "current_handicap_prices": 2,
-    "reported_handicap_numbers": 2,
-    "detail_objects": 2,
-    "historical_spf_matches_verified": 2,
-    "historical_spf_rows": 2,
-    "historical_spf_single_snapshot_matches": 2,
-    "historical_spf_multi_snapshot_matches": 0,
-    "historical_spf_price_change_matches": 0,
-    "current_spf_matches_latest_history": 2,
+    "fixture_ids": 10,
+    "matches_evaluated": 10,
+    "current_spf_prices": 9,
+    "current_handicap_prices": 10,
+    "reported_handicap_numbers": 10,
+    "detail_objects": 10,
+    "historical_spf_matches_verified": 9,
+    "historical_spf_rows": 14,
+    "historical_spf_single_snapshot_matches": 4,
+    "historical_spf_multi_snapshot_matches": 5,
+    "historical_spf_price_change_matches": 5,
+    "current_spf_matches_latest_history": 9,
     "current_spf_divergence_or_lag": 0,
-    "source_sp_timestamp_missing": 0,
-    "source_sp_without_update_over_12h": 2,
+    "source_sp_timestamp_missing": 1,
+    "source_sp_without_update_over_12h": 9,
     "source_sp_without_update_over_24h": 0,
-    "captured_before_kickoff": 2,
+    "captured_before_kickoff": 10,
     "captured_after_kickoff": 0,
-    "prematch_verified_history_snapshots": 2,
+    "prematch_verified_history_snapshots": 9,
     "third_party_handicap_historical_rows": 0,
     "verified_official_jc_sp_matches": 0
   },
-  "quality_gate": "RESEARCH_DATA_AVAILABLE",
+  "quality_gate": "PARTIAL_RESEARCH_DATA",
   "fixture_pool_integrity": "COMPLETE",
-  "collection_finished_at_bj": "2026-12-03T07:24:26.395774+08:00",
-  "odds_trend_gate": "NO_MULTI_SNAPSHOT_TREND",
+  "collection_finished_at_bj": "2026-12-04T09:59:38.226313+08:00",
+  "odds_trend_gate": "PARTIAL_MULTI_SNAPSHOT_COVERAGE",
   "betting_gate": "BLOCKED_REQUIRES_OFFICIAL_SP_INDEPENDENT_PROBABILITIES_AND_EV",
   "known_gaps": [
     "Caidao third-party quotes have not been directly matched to official JC feed",
