@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "collected_at_bj": "2026-12-19T03:19:27.031840+08:00",
-  "last_snapshot_path": "mfm-data/caidao-live/2026-12-19/20261219T031927032100+0800.json",
+  "collected_at_bj": "2026-12-19T14:10:59.989393+08:00",
+  "last_snapshot_path": "mfm-data/caidao-live/2026-12-19/20261219T141059989709+0800.json",
   "quality_gate": "RESEARCH_DATA_AVAILABLE",
   "odds_trend_gate": "PARTIAL_MULTI_SNAPSHOT_COVERAGE",
   "fixture_pool_integrity": "COMPLETE",
@@ -10,21 +10,21 @@
   "fixture_sources": {
     "0": {
       "status": "SUCCESS",
-      "raw_rows": 36,
-      "date_rows": 18,
+      "raw_rows": 39,
+      "date_rows": 19,
       "provider_id_date_counts": {
-        "20261220": 12,
-        "20261219": 18,
-        "20261218": 6
+        "20261221": 5,
+        "20261220": 15,
+        "20261219": 19
       },
       "provider_id_unrecognized_rows": 0
     },
     "1": {
       "status": "SUCCESS",
-      "raw_rows": 340,
+      "raw_rows": 346,
       "date_rows": 0,
       "provider_id_date_counts": {
-        "20261218": 2,
+        "20261218": 8,
         "20261217": 8,
         "20261216": 7,
         "20261215": 1,
@@ -45,25 +45,25 @@
   },
   "betting_gate": "BLOCKED_REQUIRES_OFFICIAL_SP_INDEPENDENT_PROBABILITIES_AND_EV",
   "coverage": {
-    "fixture_ids": 18,
-    "matches_evaluated": 18,
-    "current_spf_prices": 18,
-    "current_handicap_prices": 18,
-    "reported_handicap_numbers": 18,
-    "detail_objects": 18,
-    "historical_spf_matches_verified": 18,
-    "historical_spf_rows": 20,
-    "historical_spf_single_snapshot_matches": 16,
-    "historical_spf_multi_snapshot_matches": 2,
-    "historical_spf_price_change_matches": 2,
-    "current_spf_matches_latest_history": 18,
+    "fixture_ids": 19,
+    "matches_evaluated": 19,
+    "current_spf_prices": 19,
+    "current_handicap_prices": 19,
+    "reported_handicap_numbers": 19,
+    "detail_objects": 19,
+    "historical_spf_matches_verified": 19,
+    "historical_spf_rows": 75,
+    "historical_spf_single_snapshot_matches": 3,
+    "historical_spf_multi_snapshot_matches": 16,
+    "historical_spf_price_change_matches": 16,
+    "current_spf_matches_latest_history": 19,
     "current_spf_divergence_or_lag": 0,
     "source_sp_timestamp_missing": 0,
-    "source_sp_without_update_over_12h": 17,
-    "source_sp_without_update_over_24h": 0,
-    "captured_before_kickoff": 18,
-    "captured_after_kickoff": 0,
-    "prematch_verified_history_snapshots": 18,
+    "source_sp_without_update_over_12h": 3,
+    "source_sp_without_update_over_24h": 2,
+    "captured_before_kickoff": 16,
+    "captured_after_kickoff": 3,
+    "prematch_verified_history_snapshots": 16,
     "third_party_handicap_historical_rows": 0,
     "verified_official_jc_sp_matches": 0
   },
@@ -74,23 +74,23 @@
       "home": "水户蜀葵",
       "away": "东京FC",
       "kickoff_bj": "2026-12-19T13:00:00+08:00",
-      "collection_phase": "PRE_KICKOFF",
+      "collection_phase": "POST_KICKOFF",
       "spf": {
-        "home": 8.0,
-        "draw": 4.4,
-        "away": 1.27
+        "home": 6.23,
+        "draw": 4.1,
+        "away": 1.36
       },
       "hhad_line": 1,
       "hhad_sp": {
-        "home": 2.93,
-        "draw": 3.15,
-        "away": 2.08
+        "home": 2.58,
+        "draw": 3.17,
+        "away": 2.29
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:45+08:00",
-      "source_sp_update_age_hours": 17.82,
-      "prematch_snapshot_verified": true,
+      "spf_history_rows": 9,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T12:50:20+08:00",
+      "source_sp_update_age_hours": 1.34,
+      "prematch_snapshot_verified": false,
       "detail_available": true
     },
     {
@@ -99,23 +99,23 @@
       "home": "长崎航海",
       "away": "浦和红钻",
       "kickoff_bj": "2026-12-19T13:30:00+08:00",
-      "collection_phase": "PRE_KICKOFF",
+      "collection_phase": "POST_KICKOFF",
       "spf": {
-        "home": 4.1,
-        "draw": 3.75,
-        "away": 1.59
+        "home": 3.86,
+        "draw": 3.42,
+        "away": 1.7
       },
       "hhad_line": 1,
       "hhad_sp": {
-        "home": 2.0,
-        "draw": 3.4,
-        "away": 2.9
+        "home": 1.84,
+        "draw": 3.45,
+        "away": 3.27
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.82,
-      "prematch_snapshot_verified": true,
+      "spf_history_rows": 9,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:07:50+08:00",
+      "source_sp_update_age_hours": 1.05,
+      "prematch_snapshot_verified": false,
       "detail_available": true
     },
     {
@@ -124,23 +124,23 @@
       "home": "神户胜利",
       "away": "横滨水手",
       "kickoff_bj": "2026-12-19T14:00:00+08:00",
-      "collection_phase": "PRE_KICKOFF",
+      "collection_phase": "POST_KICKOFF",
       "spf": {
-        "home": 1.81,
-        "draw": 3.5,
-        "away": 3.32
+        "home": 1.9,
+        "draw": 3.3,
+        "away": 3.22
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 3.5,
-        "draw": 3.6,
-        "away": 1.74
+        "home": 4.18,
+        "draw": 3.4,
+        "away": 1.65
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.82,
-      "prematch_snapshot_verified": true,
+      "spf_history_rows": 7,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:35:48+08:00",
+      "source_sp_update_age_hours": 0.58,
+      "prematch_snapshot_verified": false,
       "detail_available": true
     },
     {
@@ -151,20 +151,20 @@
       "kickoff_bj": "2026-12-19T15:00:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 2.75,
-        "draw": 3.6,
-        "away": 2.01
+        "home": 2.59,
+        "draw": 3.4,
+        "away": 2.18
       },
       "hhad_line": 1,
       "hhad_sp": {
-        "home": 1.58,
+        "home": 1.48,
         "draw": 4.0,
-        "away": 3.9
+        "away": 4.68
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.82,
+      "spf_history_rows": 5,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:09:46+08:00",
+      "source_sp_update_age_hours": 1.02,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -176,20 +176,20 @@
       "kickoff_bj": "2026-12-19T16:40:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 2.57,
-        "draw": 3.17,
-        "away": 2.3
+        "home": 2.25,
+        "draw": 2.88,
+        "away": 2.88
       },
       "hhad_line": 1,
       "hhad_sp": {
-        "home": 1.45,
-        "draw": 3.95,
-        "away": 5.1
+        "home": 1.29,
+        "draw": 4.35,
+        "away": 7.42
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.82,
+      "spf_history_rows": 6,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:05:26+08:00",
+      "source_sp_update_age_hours": 1.09,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -201,20 +201,45 @@
       "kickoff_bj": "2026-12-19T20:30:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.75,
+        "home": 1.74,
         "draw": 3.6,
-        "away": 3.45
+        "away": 3.48
       },
       "hhad_line": -1,
       "hhad_sp": {
         "home": 3.2,
-        "draw": 3.7,
-        "away": 1.8
+        "draw": 3.65,
+        "away": 1.81
+      },
+      "spf_history_rows": 3,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T12:48:24+08:00",
+      "source_sp_update_age_hours": 1.37,
+      "prematch_snapshot_verified": true,
+      "detail_available": true
+    },
+    {
+      "id": "F20261219007",
+      "number": "周六007",
+      "home": "伯明翰",
+      "away": "西汉姆联",
+      "kickoff_bj": "2026-12-19T20:30:00+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "spf": {
+        "home": 2.78,
+        "draw": 3.2,
+        "away": 2.14
+      },
+      "hhad_line": 1,
+      "hhad_sp": {
+        "home": 1.52,
+        "draw": 3.9,
+        "away": 4.45
       },
       "spf_history_rows": 1,
       "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.82,
+      "last_source_sp_updated_at_bj": "2026-12-19T09:26:04+08:00",
+      "source_sp_update_age_hours": 4.74,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -226,20 +251,20 @@
       "kickoff_bj": "2026-12-19T21:00:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.38,
-        "draw": 4.5,
-        "away": 5.2
+        "home": 1.35,
+        "draw": 4.48,
+        "away": 5.7
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 2.18,
-        "draw": 3.6,
-        "away": 2.48
+        "home": 2.17,
+        "draw": 3.5,
+        "away": 2.55
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.82,
+      "spf_history_rows": 2,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:01:35+08:00",
+      "source_sp_update_age_hours": 1.15,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -251,20 +276,20 @@
       "kickoff_bj": "2026-12-19T22:30:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.68,
-        "draw": 3.7,
-        "away": 3.65
+        "home": 1.8,
+        "draw": 3.55,
+        "away": 3.31
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 3.0,
-        "draw": 3.68,
-        "away": 1.87
+        "home": 3.43,
+        "draw": 3.7,
+        "away": 1.73
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:45+08:00",
-      "source_sp_update_age_hours": 17.82,
+      "spf_history_rows": 4,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T12:53:02+08:00",
+      "source_sp_update_age_hours": 1.3,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -276,20 +301,20 @@
       "kickoff_bj": "2026-12-19T22:30:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.64,
-        "draw": 3.8,
-        "away": 3.75
+        "home": 1.56,
+        "draw": 3.95,
+        "away": 4.08
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 2.9,
-        "draw": 3.65,
-        "away": 1.92
+        "home": 2.71,
+        "draw": 3.6,
+        "away": 2.03
       },
-      "spf_history_rows": 2,
+      "spf_history_rows": 4,
       "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
-      "last_source_sp_updated_at_bj": "2026-12-18T14:15:02+08:00",
-      "source_sp_update_age_hours": 13.07,
+      "last_source_sp_updated_at_bj": "2026-12-19T11:43:30+08:00",
+      "source_sp_update_age_hours": 2.46,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -307,14 +332,14 @@
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 1.87,
-        "draw": 3.65,
-        "away": 3.02
+        "home": 1.84,
+        "draw": 3.71,
+        "away": 3.06
       },
       "spf_history_rows": 1,
       "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
       "last_source_sp_updated_at_bj": "2026-12-18T09:29:45+08:00",
-      "source_sp_update_age_hours": 17.82,
+      "source_sp_update_age_hours": 28.68,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -326,20 +351,20 @@
       "kickoff_bj": "2026-12-19T23:00:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.65,
-        "draw": 3.35,
-        "away": 4.25
+        "home": 1.63,
+        "draw": 3.38,
+        "away": 4.35
       },
       "hhad_line": -1,
       "hhad_sp": {
         "home": 3.15,
-        "draw": 3.3,
-        "away": 1.93
+        "draw": 3.21,
+        "away": 1.96
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.83,
+      "spf_history_rows": 2,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T12:53:39+08:00",
+      "source_sp_update_age_hours": 1.29,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -364,7 +389,7 @@
       "spf_history_rows": 1,
       "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
       "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.83,
+      "source_sp_update_age_hours": 28.69,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -389,7 +414,7 @@
       "spf_history_rows": 2,
       "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
       "last_source_sp_updated_at_bj": "2026-12-18T17:03:01+08:00",
-      "source_sp_update_age_hours": 10.27,
+      "source_sp_update_age_hours": 21.13,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -401,20 +426,20 @@
       "kickoff_bj": "2026-12-20T01:00:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 2.42,
-        "draw": 3.3,
-        "away": 2.37
+        "home": 2.44,
+        "draw": 3.14,
+        "away": 2.43
       },
       "hhad_line": 1,
       "hhad_sp": {
-        "home": 1.41,
-        "draw": 4.1,
-        "away": 5.4
+        "home": 1.39,
+        "draw": 4.15,
+        "away": 5.6
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.83,
+      "spf_history_rows": 3,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:29:33+08:00",
+      "source_sp_update_age_hours": 0.69,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -426,20 +451,20 @@
       "kickoff_bj": "2026-12-20T01:30:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.63,
-        "draw": 3.75,
-        "away": 3.85
+        "home": 1.69,
+        "draw": 3.57,
+        "away": 3.73
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 2.9,
-        "draw": 3.55,
-        "away": 1.95
+        "home": 2.97,
+        "draw": 3.69,
+        "away": 1.88
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:45+08:00",
-      "source_sp_update_age_hours": 17.83,
+      "spf_history_rows": 5,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:38:14+08:00",
+      "source_sp_update_age_hours": 0.54,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -451,20 +476,20 @@
       "kickoff_bj": "2026-12-20T01:30:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.95,
-        "draw": 3.9,
-        "away": 2.7
+        "home": 1.72,
+        "draw": 4.1,
+        "away": 3.18
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 3.6,
-        "draw": 4.15,
-        "away": 1.61
+        "home": 2.95,
+        "draw": 3.85,
+        "away": 1.85
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.83,
+      "spf_history_rows": 5,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T12:41:16+08:00",
+      "source_sp_update_age_hours": 1.49,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -476,20 +501,20 @@
       "kickoff_bj": "2026-12-20T01:30:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 3.0,
-        "draw": 3.35,
-        "away": 1.97
+        "home": 3.13,
+        "draw": 3.28,
+        "away": 1.94
       },
       "hhad_line": 1,
       "hhad_sp": {
-        "home": 1.61,
-        "draw": 3.75,
+        "home": 1.65,
+        "draw": 3.55,
         "away": 3.98
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:45+08:00",
-      "source_sp_update_age_hours": 17.83,
+      "spf_history_rows": 4,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T12:59:24+08:00",
+      "source_sp_update_age_hours": 1.19,
       "prematch_snapshot_verified": true,
       "detail_available": true
     },
@@ -501,20 +526,20 @@
       "kickoff_bj": "2026-12-20T03:45:00+08:00",
       "collection_phase": "PRE_KICKOFF",
       "spf": {
-        "home": 1.72,
-        "draw": 3.45,
+        "home": 1.74,
+        "draw": 3.37,
         "away": 3.73
       },
       "hhad_line": -1,
       "hhad_sp": {
-        "home": 3.28,
-        "draw": 3.55,
-        "away": 1.81
+        "home": 3.33,
+        "draw": 3.45,
+        "away": 1.82
       },
-      "spf_history_rows": 1,
-      "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-      "last_source_sp_updated_at_bj": "2026-12-18T09:29:44+08:00",
-      "source_sp_update_age_hours": 17.83,
+      "spf_history_rows": 2,
+      "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+      "last_source_sp_updated_at_bj": "2026-12-19T13:16:00+08:00",
+      "source_sp_update_age_hours": 0.92,
       "prematch_snapshot_verified": true,
       "detail_available": true
     }
