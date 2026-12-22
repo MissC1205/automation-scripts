@@ -1,17 +1,125 @@
 {
-  "generated_at_bj": "2026-12-22T02:20:26.594266+08:00",
+  "generated_at_bj": "2026-12-22T16:07:53.974340+08:00",
   "sale_date": "2026-12-22",
-  "source_snapshot_at_bj": "2026-12-22T02:15:38.267698+08:00",
-  "source_age_hours": 0.08,
-  "source_fixture_count": 0,
+  "source_snapshot_at_bj": "2026-12-22T16:00:14.038598+08:00",
+  "source_age_hours": 0.13,
+  "source_fixture_count": 3,
   "full_jc_pool_verified": false,
   "coverage_status": "UNVERIFIED_DO_NOT_CLAIM_COMPLETE",
   "warnings": [
-    "NO_MATCHES",
     "OFFICIAL_SP_UNAVAILABLE",
-    "FIXTURE_IDENTITY_NOT_INDEPENDENTLY_VERIFIED"
+    "FIXTURE_IDENTITY_NOT_INDEPENDENTLY_VERIFIED",
+    "SOURCE_ODDS_STALE"
   ],
-  "matches_to_analyze": [],
+  "matches_to_analyze": [
+    {
+      "id": "F20261222001",
+      "number": "周二001",
+      "home": "布拉加",
+      "away": "维塞乌",
+      "kickoff_bj": "2026-12-23T02:45:00+08:00",
+      "source_spf": {
+        "home": 1.28,
+        "draw": 4.45,
+        "away": 7.5
+      },
+      "source_handicap": -1,
+      "source_handicap_sp": {
+        "home": 2.06,
+        "draw": 3.17,
+        "away": 2.95
+      },
+      "source_odds_time": "2026-12-22T13:09:55+08:00",
+      "source_odds_age_hours": 2.97,
+      "source_odds_stale": false,
+      "odds_history_rows": 2,
+      "research_status": "NEEDS_INDEPENDENT_TEAM_AND_FIXTURE_VERIFICATION",
+      "independent_probability": null,
+      "predictions": null,
+      "required_evidence": [
+        "recent_form",
+        "home_away",
+        "lineups_injuries",
+        "motivation_schedule",
+        "multi_source_market_history"
+      ],
+      "missing_evidence": [
+        "official_jc_sp",
+        "independent_probability",
+        "independent_fixture_verification"
+      ]
+    },
+    {
+      "id": "F20261222002",
+      "number": "周二002",
+      "home": "国际米兰",
+      "away": "拉齐奥",
+      "kickoff_bj": "2026-12-23T04:00:00+08:00",
+      "source_spf": {
+        "home": 1.68,
+        "draw": 3.6,
+        "away": 3.75
+      },
+      "source_handicap": -1,
+      "source_handicap_sp": {
+        "home": 3.02,
+        "draw": 3.55,
+        "away": 1.9
+      },
+      "source_odds_time": "2026-12-22T13:33:38+08:00",
+      "source_odds_age_hours": 2.57,
+      "source_odds_stale": false,
+      "odds_history_rows": 5,
+      "research_status": "NEEDS_INDEPENDENT_TEAM_AND_FIXTURE_VERIFICATION",
+      "independent_probability": null,
+      "predictions": null,
+      "required_evidence": [
+        "recent_form",
+        "home_away",
+        "lineups_injuries",
+        "motivation_schedule",
+        "multi_source_market_history"
+      ],
+      "missing_evidence": [
+        "official_jc_sp",
+        "independent_probability",
+        "independent_fixture_verification"
+      ]
+    },
+    {
+      "id": "F20261222003",
+      "number": "周二003",
+      "home": "里斯本",
+      "away": "埃斯托里",
+      "kickoff_bj": "2026-12-23T04:45:00+08:00",
+      "source_spf": null,
+      "source_handicap": -2,
+      "source_handicap_sp": {
+        "home": 2.1,
+        "draw": 3.6,
+        "away": 2.6
+      },
+      "source_odds_time": null,
+      "source_odds_age_hours": null,
+      "source_odds_stale": true,
+      "odds_history_rows": 0,
+      "research_status": "NEEDS_INDEPENDENT_TEAM_AND_FIXTURE_VERIFICATION",
+      "independent_probability": null,
+      "predictions": null,
+      "required_evidence": [
+        "recent_form",
+        "home_away",
+        "lineups_injuries",
+        "motivation_schedule",
+        "multi_source_market_history"
+      ],
+      "missing_evidence": [
+        "official_jc_sp",
+        "independent_probability",
+        "independent_fixture_verification"
+      ]
+    }
+  ],
   "workflow_rule": "External cross-check and independent modelling required; this handoff is not a prediction.",
   "best_parlay": null,
   "parlay_reason": "No independently validated probabilities and official prices"
