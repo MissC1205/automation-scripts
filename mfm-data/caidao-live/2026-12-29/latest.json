@@ -1,7 +1,7 @@
 {
   "format_version": "1.0",
   "sale_date_bj": "2026-12-29",
-  "collection_started_at_bj": "2026-12-29T16:18:38.064400+08:00",
+  "collection_started_at_bj": "2026-12-29T16:51:32.188087+08:00",
   "source_provider": "Caidao 采道 public H5",
   "source_type": "THIRD_PARTY_AGGREGATOR_NOT_OFFICIAL_JC",
   "source_url": "http://zk.bjjckx.com",
@@ -56,43 +56,43 @@
       "away": "惠灵顿",
       "competition": "澳超",
       "kickoff_bj": "2026-12-29T16:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:40.294262+08:00",
-      "collection_phase": "PRE_KICKOFF",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:34.814610+08:00",
+      "collection_phase": "POST_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "2.25|3.30|2.55",
-          "rqspfOdds": "4.85|4.10|1.45",
+          "spfOdds": "2.20|3.30|2.62",
+          "rqspfOdds": "4.70|4.00|1.48",
           "concedeNum": -1,
           "bfOdds": "46.00|8.75|13.00|8.00|25.00|17.00|21.00|65.00|42.00|46.00|120.0|100.0|100.0|100.0|14.00|6.25|10.50|40.00|48.00|9.25|15.00|8.75|31.00|19.00|22.00|75.00|45.00|50.00|125.0|100.0|100.0",
-          "zjqOdds": "14.00|5.50|3.60|3.85|5.00|7.75|13.50|16.50",
+          "zjqOdds": "14.00|5.50|3.50|3.65|5.10|8.00|16.00|17.50",
           "bqcOdds": "3.75|13.50|19.00|5.90|5.70|6.20|18.00|13.50|4.45"
         },
         "spf": {
-          "home": 2.25,
+          "home": 2.2,
           "draw": 3.3,
-          "away": 2.55
+          "away": 2.62
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 4.85,
-          "draw": 4.1,
-          "away": 1.45
+          "home": 4.7,
+          "draw": 4.0,
+          "away": 1.48
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
           14.0,
           5.5,
-          3.6,
-          3.85,
-          5.0,
-          7.75,
-          13.5,
-          16.5
+          3.5,
+          3.65,
+          5.1,
+          8.0,
+          16.0,
+          17.5
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:41.075329+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:35.910935+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -274,7 +274,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:39",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -352,6 +352,15 @@
             "away": 2.55,
             "source_odds_flag": "-1|0|1",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-29T16:41:43+08:00",
+            "source_time_raw": "2026-12-29 16:41:43",
+            "home": 2.2,
+            "draw": 3.3,
+            "away": 2.62,
+            "source_odds_flag": "-1|0|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -360,21 +369,21 @@
         "provider_away": "惠灵顿",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 7,
+        "source_history_count": 8,
         "duplicate_timestamps": 0,
-        "history_count": 7,
+        "history_count": 8,
         "earliest_source_updated_at_bj": "2026-12-28T13:43:07+08:00",
-        "latest_source_updated_at_bj": "2026-12-29T15:47:39+08:00",
+        "latest_source_updated_at_bj": "2026-12-29T16:41:43+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 7,
+        "history_spf_quote_count": 8,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
-        "history_as_of": "2026-12-29T15:47:39+08:00",
-        "source_sp_update_age_hours": 0.52,
-        "true_prematch_snapshot": true,
+        "history_as_of": "2026-12-29T16:41:43+08:00",
+        "source_sp_update_age_hours": 0.16,
+        "true_prematch_snapshot": false,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
         "probability_model_calibrated": false
@@ -454,7 +463,7 @@
       "away": "布莱克本",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T02:00:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:41.899376+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:36.881466+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -462,7 +471,7 @@
           "rqspfOdds": "3.10|3.16|2.00",
           "concedeNum": -1,
           "bfOdds": "75.00|5.70|6.70|6.75|11.50|13.00|29.00|30.00|35.00|65.00|90.00|100.0|150.0|400.0|9.50|5.70|14.00|80.00|300.0|11.00|24.00|13.00|75.00|50.00|55.00|50.00|150.0|200.0|500.0|500.0|500.0",
-          "zjqOdds": "9.50|4.40|3.10|3.65|6.15|12.00|21.00|32.00",
+          "zjqOdds": "9.50|4.50|3.05|3.55|6.15|12.00|23.00|36.00",
           "bqcOdds": "2.50|16.00|38.00|3.95|4.90|10.50|26.00|16.00|9.00"
         },
         "spf": {
@@ -479,18 +488,18 @@
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
           9.5,
-          4.4,
-          3.1,
-          3.65,
+          4.5,
+          3.05,
+          3.55,
           6.15,
           12.0,
-          21.0,
-          32.0
+          23.0,
+          36.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:42.918144+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:37.949236+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 1,
@@ -672,7 +681,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:41",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 4,
         "injury_data_presence_only_not_absence_verification": true,
@@ -735,7 +744,7 @@
         "history_spf_quote_count": 3,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T15:08:22+08:00",
-        "source_sp_update_age_hours": 1.17,
+        "source_sp_update_age_hours": 1.72,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -816,7 +825,7 @@
       "away": "法马利康",
       "competition": "葡超",
       "kickoff_bj": "2026-12-30T02:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:43.575689+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:38.859774+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -852,7 +861,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:44.182703+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:39.721292+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -1034,7 +1043,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:42",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 9,
         "injury_data_presence_only_not_absence_verification": true,
@@ -1097,7 +1106,7 @@
         "history_spf_quote_count": 3,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T15:24:34+08:00",
-        "source_sp_update_age_hours": 0.9,
+        "source_sp_update_age_hours": 1.45,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -1178,27 +1187,27 @@
       "away": "利兹联",
       "competition": "英超",
       "kickoff_bj": "2026-12-30T03:30:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:45.083437+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:40.625177+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "4.15|3.15|1.72",
-          "rqspfOdds": "1.82|3.30|3.48",
+          "spfOdds": "4.35|3.15|1.69",
+          "rqspfOdds": "1.85|3.25|3.43",
           "concedeNum": 1,
           "bfOdds": "200.0|9.50|23.00|12.00|80.00|40.00|45.00|250.0|150.0|175.0|700.0|500.0|600.0|400.0|9.00|5.80|14.00|70.00|75.00|5.70|7.25|6.50|13.00|13.00|27.00|35.00|33.00|70.00|120.0|100.0|150.0",
           "zjqOdds": "9.00|4.30|3.00|3.70|6.25|13.00|23.00|37.00",
-          "bqcOdds": "7.50|14.50|22.00|8.50|4.80|4.40|30.00|14.50|2.85"
+          "bqcOdds": "8.00|14.50|22.00|9.50|4.85|4.20|30.00|14.50|2.75"
         },
         "spf": {
-          "home": 4.15,
+          "home": 4.35,
           "draw": 3.15,
-          "away": 1.72
+          "away": 1.69
         },
         "integer_handicap": 1,
         "handicap_sp": {
-          "home": 1.82,
-          "draw": 3.3,
-          "away": 3.48
+          "home": 1.85,
+          "draw": 3.25,
+          "away": 3.43
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -1214,7 +1223,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:46.068266+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:41.887088+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 4,
@@ -1396,7 +1405,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:43",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -1492,6 +1501,15 @@
             "away": 1.72,
             "source_odds_flag": "1|1|-1",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-29T16:44:38+08:00",
+            "source_time_raw": "2026-12-29 16:44:38",
+            "home": 4.35,
+            "draw": 3.15,
+            "away": 1.69,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -1500,20 +1518,20 @@
         "provider_away": "利兹联",
         "integer_handicap": "+1",
         "source_identity_alias_used": false,
-        "source_history_count": 9,
+        "source_history_count": 10,
         "duplicate_timestamps": 0,
-        "history_count": 9,
+        "history_count": 10,
         "earliest_source_updated_at_bj": "2026-12-29T09:58:02+08:00",
-        "latest_source_updated_at_bj": "2026-12-29T15:26:45+08:00",
+        "latest_source_updated_at_bj": "2026-12-29T16:44:38+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 9,
+        "history_spf_quote_count": 10,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
-        "history_as_of": "2026-12-29T15:26:45+08:00",
-        "source_sp_update_age_hours": 0.87,
+        "history_as_of": "2026-12-29T16:44:38+08:00",
+        "source_sp_update_age_hours": 0.12,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -1594,7 +1612,7 @@
       "away": "林肯城",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:46.923500+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:42.777695+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -1630,7 +1648,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:47.792658+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:43.875798+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 0,
@@ -1812,7 +1830,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:45",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 2,
         "injury_data_presence_only_not_absence_verification": true,
@@ -1857,7 +1875,7 @@
         "history_spf_quote_count": 1,
         "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
         "history_as_of": "2026-12-29T09:58:02+08:00",
-        "source_sp_update_age_hours": 6.35,
+        "source_sp_update_age_hours": 6.89,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -1938,7 +1956,7 @@
       "away": "博尔顿",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:48.444796+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:44.822161+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -1974,7 +1992,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:49.270129+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:46.096977+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 0,
@@ -2156,7 +2174,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:46",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -2201,7 +2219,7 @@
         "history_spf_quote_count": 1,
         "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
         "history_as_of": "2026-12-29T09:58:02+08:00",
-        "source_sp_update_age_hours": 6.35,
+        "source_sp_update_age_hours": 6.9,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -2282,7 +2300,7 @@
       "away": "查尔顿",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:50.140271+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:47.007131+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -2318,7 +2336,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:50.943553+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:48.108487+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 0,
@@ -2500,7 +2518,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:47",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -2545,7 +2563,7 @@
         "history_spf_quote_count": 1,
         "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
         "history_as_of": "2026-12-29T09:58:02+08:00",
-        "source_sp_update_age_hours": 6.35,
+        "source_sp_update_age_hours": 6.9,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -2626,7 +2644,7 @@
       "away": "女王巡游",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:51.814286+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:49.204266+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -2662,7 +2680,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:52.833885+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:50.283136+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -2844,7 +2862,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:49",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -2916,7 +2934,7 @@
         "history_spf_quote_count": 4,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T15:52:03+08:00",
-        "source_sp_update_age_hours": 0.45,
+        "source_sp_update_age_hours": 1.0,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -2997,7 +3015,7 @@
       "away": "谢菲联",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:53.661680+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:51.183201+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -3033,7 +3051,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:54.743539+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:52.262357+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 1,
@@ -3215,7 +3233,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:50",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -3278,7 +3296,7 @@
         "history_spf_quote_count": 3,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T14:13:28+08:00",
-        "source_sp_update_age_hours": 2.09,
+        "source_sp_update_age_hours": 2.64,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -3359,27 +3377,27 @@
       "away": "斯托克城",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:55.443795+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:53.166487+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "3.11|3.05|2.04",
-          "rqspfOdds": "1.58|3.60|4.38",
+          "spfOdds": "3.16|3.10|2.00",
+          "rqspfOdds": "1.61|3.50|4.30",
           "concedeNum": 1,
           "bfOdds": "175.0|8.00|13.00|9.00|35.00|26.00|35.00|100.0|90.00|150.0|500.0|350.0|500.0|400.0|10.00|5.50|12.00|70.00|90.00|6.50|9.00|7.20|19.00|16.00|28.00|60.00|50.00|90.00|175.0|175.0|300.0",
           "zjqOdds": "10.00|4.60|3.10|3.65|5.80|11.50|21.00|30.00",
-          "bqcOdds": "5.20|15.00|28.00|6.70|4.50|4.80|32.00|15.00|3.55"
+          "bqcOdds": "5.25|15.00|28.00|7.00|4.50|4.70|32.00|15.00|3.50"
         },
         "spf": {
-          "home": 3.11,
-          "draw": 3.05,
-          "away": 2.04
+          "home": 3.16,
+          "draw": 3.1,
+          "away": 2.0
         },
         "integer_handicap": 1,
         "handicap_sp": {
-          "home": 1.58,
-          "draw": 3.6,
-          "away": 4.38
+          "home": 1.61,
+          "draw": 3.5,
+          "away": 4.3
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -3395,7 +3413,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:56.453118+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:54.461637+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -3577,7 +3595,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:52",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -3610,6 +3628,15 @@
             "away": 2.04,
             "source_odds_flag": "1|0|-1",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-29T16:29:50+08:00",
+            "source_time_raw": "2026-12-29 16:29:50",
+            "home": 3.16,
+            "draw": 3.1,
+            "away": 2.0,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -3618,20 +3645,20 @@
         "provider_away": "斯托克城",
         "integer_handicap": "+1",
         "source_identity_alias_used": false,
-        "source_history_count": 2,
+        "source_history_count": 3,
         "duplicate_timestamps": 0,
-        "history_count": 2,
+        "history_count": 3,
         "earliest_source_updated_at_bj": "2026-12-29T09:58:02+08:00",
-        "latest_source_updated_at_bj": "2026-12-29T13:27:17+08:00",
+        "latest_source_updated_at_bj": "2026-12-29T16:29:50+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 2,
+        "history_spf_quote_count": 3,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
-        "history_as_of": "2026-12-29T13:27:17+08:00",
-        "source_sp_update_age_hours": 2.86,
+        "history_as_of": "2026-12-29T16:29:50+08:00",
+        "source_sp_update_age_hours": 0.37,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -3712,7 +3739,7 @@
       "away": "朴次茅斯",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:57.116286+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:55.553947+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -3748,7 +3775,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:57.919846+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:56.639780+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 1,
@@ -3930,7 +3957,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:53",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -3984,7 +4011,7 @@
         "history_spf_quote_count": 2,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T15:42:45+08:00",
-        "source_sp_update_age_hours": 0.6,
+        "source_sp_update_age_hours": 1.15,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -4065,7 +4092,7 @@
       "away": "伍尔弗",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:18:58.584882+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:57.770605+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -4101,7 +4128,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:18:59.582996+08:00",
+        "retrieved_at_bj": "2026-12-29T16:51:58.876330+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -4283,7 +4310,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:54",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -4328,7 +4355,7 @@
         "history_spf_quote_count": 1,
         "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
         "history_as_of": "2026-12-29T09:58:02+08:00",
-        "source_sp_update_age_hours": 6.35,
+        "source_sp_update_age_hours": 6.9,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -4409,16 +4436,16 @@
       "away": "加的夫城",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:19:00.239424+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:51:59.789899+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
           "spfOdds": "1.70|3.87|3.42",
           "rqspfOdds": "3.00|3.72|1.86",
           "concedeNum": -1,
-          "bfOdds": "21.00|11.50|11.00|7.00|16.00|10.50|14.00|32.00|23.00|30.00|75.00|60.00|75.00|100.0|24.00|7.50|9.50|28.00|50.00|18.00|24.00|10.00|50.00|22.00|22.00|100.0|60.00|60.00|350.0|200.0|200.0",
-          "zjqOdds": "24.00|8.15|4.55|3.60|4.10|6.25|9.50|12.00",
-          "bqcOdds": "2.70|14.00|28.00|4.25|7.00|9.50|18.00|14.00|6.00"
+          "bfOdds": "17.00|12.50|12.00|7.00|16.00|10.50|14.00|32.00|21.00|28.00|65.00|50.00|60.00|80.00|30.00|7.50|9.50|25.00|40.00|22.00|26.00|11.00|50.00|22.00|22.00|100.0|55.00|55.00|300.0|150.0|150.0",
+          "zjqOdds": "30.00|9.00|4.75|3.70|4.10|5.75|9.00|10.00",
+          "bqcOdds": "2.70|14.00|28.00|4.05|7.60|9.50|18.00|14.00|6.00"
         },
         "spf": {
           "home": 1.7,
@@ -4433,19 +4460,19 @@
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          24.0,
-          8.15,
-          4.55,
-          3.6,
+          30.0,
+          9.0,
+          4.75,
+          3.7,
           4.1,
-          6.25,
-          9.5,
-          12.0
+          5.75,
+          9.0,
+          10.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:19:01.032102+08:00",
+        "retrieved_at_bj": "2026-12-29T16:52:00.888884+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -4627,7 +4654,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:55",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -4681,7 +4708,7 @@
         "history_spf_quote_count": 2,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T12:30:33+08:00",
-        "source_sp_update_age_hours": 3.81,
+        "source_sp_update_age_hours": 4.36,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -4762,7 +4789,7 @@
       "away": "曼城",
       "competition": "英超",
       "kickoff_bj": "2026-12-30T04:15:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:19:01.700518+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:52:01.804772+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -4798,7 +4825,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:19:02.305031+08:00",
+        "retrieved_at_bj": "2026-12-29T16:52:02.694533+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 3,
@@ -4980,7 +5007,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:57",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -5052,7 +5079,7 @@
         "history_spf_quote_count": 4,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T15:35:36+08:00",
-        "source_sp_update_age_hours": 0.72,
+        "source_sp_update_age_hours": 1.27,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -5133,7 +5160,7 @@
       "away": "西汉姆联",
       "competition": "英冠",
       "kickoff_bj": "2026-12-30T04:15:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:19:02.965587+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:52:03.601716+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -5169,7 +5196,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:19:03.980750+08:00",
+        "retrieved_at_bj": "2026-12-29T16:52:04.689268+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 3,
@@ -5351,7 +5378,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:58",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -5414,7 +5441,7 @@
         "history_spf_quote_count": 3,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
         "history_as_of": "2026-12-29T15:04:31+08:00",
-        "source_sp_update_age_hours": 1.24,
+        "source_sp_update_age_hours": 1.79,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -5495,43 +5522,43 @@
       "away": "里斯本",
       "competition": "葡超",
       "kickoff_bj": "2026-12-30T04:45:00+08:00",
-      "snapshot_captured_at_bj": "2026-12-29T16:19:04.874378+08:00",
+      "snapshot_captured_at_bj": "2026-12-29T16:52:05.622100+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.55|3.70|4.46",
-          "rqspfOdds": "2.66|3.48|2.10",
+          "spfOdds": "1.58|3.60|4.40",
+          "rqspfOdds": "2.75|3.48|2.05",
           "concedeNum": -1,
-          "bfOdds": "22.00|9.00|8.75|6.60|12.50|10.50|15.00|24.00|21.00|31.00|65.00|50.00|80.00|150.0|22.00|7.00|11.00|42.00|100.0|15.00|27.00|11.00|65.00|30.00|28.00|250.0|120.0|120.0|550.0|400.0|400.0",
-          "zjqOdds": "22.00|7.25|4.30|3.40|4.15|6.75|11.50|15.00",
+          "bfOdds": "24.00|9.00|8.75|6.60|12.50|10.50|15.00|25.00|22.00|31.00|70.00|55.00|80.00|150.0|20.00|6.75|11.00|42.00|100.0|15.00|27.00|11.00|65.00|30.00|28.00|250.0|120.0|120.0|550.0|400.0|400.0",
+          "zjqOdds": "20.00|6.80|4.15|3.40|4.15|7.00|12.50|17.00",
           "bqcOdds": "2.35|14.00|32.00|4.70|6.60|11.00|18.00|14.00|7.00"
         },
         "spf": {
-          "home": 1.55,
-          "draw": 3.7,
-          "away": 4.46
+          "home": 1.58,
+          "draw": 3.6,
+          "away": 4.4
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 2.66,
+          "home": 2.75,
           "draw": 3.48,
-          "away": 2.1
+          "away": 2.05
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          22.0,
-          7.25,
-          4.3,
+          20.0,
+          6.8,
+          4.15,
           3.4,
           4.15,
-          6.75,
-          11.5,
-          15.0
+          7.0,
+          12.5,
+          17.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2026-12-29T16:19:05.488182+08:00",
+        "retrieved_at_bj": "2026-12-29T16:52:06.686791+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 5,
@@ -5713,7 +5740,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2026-12-29 16:09:59",
+        "provider_update_time_raw": "2026-12-29 16:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -5755,6 +5782,15 @@
             "away": 4.46,
             "source_odds_flag": "0|-1|1",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2026-12-29T16:21:11+08:00",
+            "source_time_raw": "2026-12-29 16:21:11",
+            "home": 1.58,
+            "draw": 3.6,
+            "away": 4.4,
+            "source_odds_flag": "1|-1|-1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -5763,20 +5799,20 @@
         "provider_away": "里斯本",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 3,
+        "source_history_count": 4,
         "duplicate_timestamps": 0,
-        "history_count": 3,
+        "history_count": 4,
         "earliest_source_updated_at_bj": "2026-12-29T09:58:02+08:00",
-        "latest_source_updated_at_bj": "2026-12-29T15:14:44+08:00",
+        "latest_source_updated_at_bj": "2026-12-29T16:21:11+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 3,
+        "history_spf_quote_count": 4,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
-        "history_as_of": "2026-12-29T15:14:44+08:00",
-        "source_sp_update_age_hours": 1.07,
+        "history_as_of": "2026-12-29T16:21:11+08:00",
+        "source_sp_update_age_hours": 0.52,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -5859,7 +5895,7 @@
     "reported_handicap_numbers": 16,
     "detail_objects": 16,
     "historical_spf_matches_verified": 16,
-    "historical_spf_rows": 49,
+    "historical_spf_rows": 53,
     "historical_spf_single_snapshot_matches": 4,
     "historical_spf_multi_snapshot_matches": 12,
     "historical_spf_price_change_matches": 12,
@@ -5868,15 +5904,15 @@
     "source_sp_timestamp_missing": 0,
     "source_sp_without_update_over_12h": 0,
     "source_sp_without_update_over_24h": 0,
-    "captured_before_kickoff": 16,
-    "captured_after_kickoff": 0,
-    "prematch_verified_history_snapshots": 16,
+    "captured_before_kickoff": 15,
+    "captured_after_kickoff": 1,
+    "prematch_verified_history_snapshots": 15,
     "third_party_handicap_historical_rows": 0,
     "verified_official_jc_sp_matches": 0
   },
   "quality_gate": "RESEARCH_DATA_AVAILABLE",
   "fixture_pool_integrity": "COMPLETE",
-  "collection_finished_at_bj": "2026-12-29T16:19:06.147868+08:00",
+  "collection_finished_at_bj": "2026-12-29T16:52:07.819305+08:00",
   "odds_trend_gate": "PARTIAL_MULTI_SNAPSHOT_COVERAGE",
   "betting_gate": "BLOCKED_REQUIRES_OFFICIAL_SP_INDEPENDENT_PROBABILITIES_AND_EV",
   "known_gaps": [
