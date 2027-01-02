@@ -1,7 +1,7 @@
 {
   "format_version": "1.0",
   "sale_date_bj": "2027-01-02",
-  "collection_started_at_bj": "2027-01-02T01:46:24.307260+08:00",
+  "collection_started_at_bj": "2027-01-02T15:42:36.184050+08:00",
   "source_provider": "Caidao 采道 public H5",
   "source_type": "THIRD_PARTY_AGGREGATOR_NOT_OFFICIAL_JC",
   "source_url": "http://zk.bjjckx.com",
@@ -16,21 +16,21 @@
   "fixture_sources": {
     "0": {
       "status": "SUCCESS",
-      "raw_rows": 34,
-      "date_rows": 16,
+      "raw_rows": 45,
+      "date_rows": 22,
       "provider_id_date_counts": {
-        "20270103": 16,
-        "20270102": 16,
-        "20270101": 2
+        "20270104": 5,
+        "20270103": 18,
+        "20270102": 22
       },
       "provider_id_unrecognized_rows": 0
     },
     "1": {
       "status": "SUCCESS",
-      "raw_rows": 274,
+      "raw_rows": 276,
       "date_rows": 0,
       "provider_id_date_counts": {
-        "20270101": 7,
+        "20270101": 9,
         "20261231": 1,
         "20261230": 9,
         "20261229": 16,
@@ -57,43 +57,43 @@
       "away": "布里斯班",
       "competition": "澳超",
       "kickoff_bj": "2027-01-02T16:40:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:27.179864+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:38.525681+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.63|3.32|4.45",
-          "rqspfOdds": "3.00|3.35|1.97",
+          "spfOdds": "1.61|3.38|4.50",
+          "rqspfOdds": "2.95|3.38|1.98",
           "concedeNum": -1,
-          "bfOdds": "38.00|7.00|7.50|6.50|12.50|10.50|20.00|27.00|25.00|48.00|75.00|65.00|125.0|150.0|12.50|6.75|11.00|50.00|90.00|13.00|27.00|13.50|70.00|36.00|36.00|200.0|125.0|125.0|500.0|350.0|400.0",
-          "zjqOdds": "12.50|5.10|3.60|3.75|5.15|8.20|15.00|20.00",
-          "bqcOdds": "2.70|14.00|31.00|4.25|5.40|9.50|20.00|14.00|7.50"
+          "bfOdds": "33.00|7.50|8.25|7.00|13.50|11.00|18.00|29.00|25.00|35.00|70.00|55.00|75.00|85.00|12.00|7.00|11.00|40.00|65.00|14.00|27.00|14.00|75.00|36.00|38.00|200.0|90.00|80.00|300.0|200.0|125.0",
+          "zjqOdds": "12.00|5.45|3.75|3.65|5.35|8.70|13.50|14.00",
+          "bqcOdds": "2.65|13.50|28.00|4.35|5.55|9.50|18.00|13.50|8.20"
         },
         "spf": {
-          "home": 1.63,
-          "draw": 3.32,
-          "away": 4.45
+          "home": 1.61,
+          "draw": 3.38,
+          "away": 4.5
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 3.0,
-          "draw": 3.35,
-          "away": 1.97
+          "home": 2.95,
+          "draw": 3.38,
+          "away": 1.98
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          12.5,
-          5.1,
-          3.6,
+          12.0,
+          5.45,
           3.75,
-          5.15,
-          8.2,
-          15.0,
-          20.0
+          3.65,
+          5.35,
+          8.7,
+          13.5,
+          14.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:27.968011+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:39.163031+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 3,
@@ -275,7 +275,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -317,6 +317,60 @@
             "away": 4.45,
             "source_odds_flag": "0|-1|1",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:05:05+08:00",
+            "source_time_raw": "2027-01-02 11:05:05",
+            "home": 1.64,
+            "draw": 3.32,
+            "away": 4.37,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:33:35+08:00",
+            "source_time_raw": "2027-01-02 11:33:35",
+            "home": 1.66,
+            "draw": 3.26,
+            "away": 4.34,
+            "source_odds_flag": "1|-1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:02:11+08:00",
+            "source_time_raw": "2027-01-02 13:02:11",
+            "home": 1.67,
+            "draw": 3.2,
+            "away": 4.4,
+            "source_odds_flag": "1|-1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:27:41+08:00",
+            "source_time_raw": "2027-01-02 13:27:41",
+            "home": 1.67,
+            "draw": 3.25,
+            "away": 4.3,
+            "source_odds_flag": "0|1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T14:05:30+08:00",
+            "source_time_raw": "2027-01-02 14:05:30",
+            "home": 1.64,
+            "draw": 3.32,
+            "away": 4.4,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T14:49:14+08:00",
+            "source_time_raw": "2027-01-02 14:49:14",
+            "home": 1.61,
+            "draw": 3.38,
+            "away": 4.5,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -325,20 +379,20 @@
         "provider_away": "布里斯班",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 3,
+        "source_history_count": 9,
         "duplicate_timestamps": 0,
-        "history_count": 3,
+        "history_count": 9,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T14:52:28+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T14:49:14+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 3,
+        "history_spf_quote_count": 9,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
-        "history_as_of": "2027-01-01T14:52:28+08:00",
-        "source_sp_update_age_hours": 10.9,
+        "history_as_of": "2027-01-02T14:49:14+08:00",
+        "source_sp_update_age_hours": 0.89,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -419,27 +473,27 @@
       "away": "热那亚",
       "competition": "意甲",
       "kickoff_bj": "2027-01-02T19:30:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:28.974645+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:40.041532+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "2.43|2.80|2.70",
-          "rqspfOdds": "6.40|3.80|1.39",
+          "spfOdds": "2.52|2.60|2.79",
+          "rqspfOdds": "6.30|3.90|1.38",
           "concedeNum": -1,
-          "bfOdds": "175.0|6.00|9.50|8.00|26.00|24.00|40.00|90.00|75.00|150.0|350.0|300.0|400.0|600.0|7.50|5.00|14.00|100.0|200.0|6.25|11.00|8.50|30.00|28.00|50.00|100.0|100.0|175.0|500.0|350.0|500.0",
+          "bfOdds": "150.0|6.00|9.50|8.00|26.00|24.00|40.00|90.00|75.00|150.0|350.0|300.0|350.0|500.0|7.50|5.00|14.00|90.00|175.0|6.25|11.00|8.75|30.00|28.00|50.00|100.0|100.0|175.0|500.0|350.0|400.0",
           "zjqOdds": "7.50|3.60|3.05|3.90|7.25|16.00|28.00|45.00",
-          "bqcOdds": "4.20|15.00|30.00|5.50|4.25|6.00|27.00|15.00|4.40"
+          "bqcOdds": "4.50|15.00|30.00|5.70|3.75|6.00|27.00|15.00|4.55"
         },
         "spf": {
-          "home": 2.43,
-          "draw": 2.8,
-          "away": 2.7
+          "home": 2.52,
+          "draw": 2.6,
+          "away": 2.79
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 6.4,
-          "draw": 3.8,
-          "away": 1.39
+          "home": 6.3,
+          "draw": 3.9,
+          "away": 1.38
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -455,7 +509,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:30.402935+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:41.294022+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 5,
@@ -637,7 +691,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -661,6 +715,42 @@
             "away": 2.7,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T10:00:34+08:00",
+            "source_time_raw": "2027-01-02 10:00:34",
+            "home": 2.46,
+            "draw": 2.74,
+            "away": 2.72,
+            "source_odds_flag": "1|-1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:38:08+08:00",
+            "source_time_raw": "2027-01-02 11:38:08",
+            "home": 2.48,
+            "draw": 2.67,
+            "away": 2.77,
+            "source_odds_flag": "1|-1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:20:15+08:00",
+            "source_time_raw": "2027-01-02 13:20:15",
+            "home": 2.46,
+            "draw": 2.67,
+            "away": 2.79,
+            "source_odds_flag": "-1|0|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T15:19:30+08:00",
+            "source_time_raw": "2027-01-02 15:19:30",
+            "home": 2.52,
+            "draw": 2.6,
+            "away": 2.79,
+            "source_odds_flag": "1|-1|0",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -669,20 +759,20 @@
         "provider_away": "热那亚",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 5,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 5,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T15:19:30+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 5,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T15:19:30+08:00",
+        "source_sp_update_age_hours": 0.39,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -763,27 +853,27 @@
       "away": "马竞",
       "competition": "西甲",
       "kickoff_bj": "2027-01-02T21:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:31.398021+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:42.348084+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "4.85|3.88|1.48",
-          "rqspfOdds": "2.20|3.35|2.60",
+          "spfOdds": "5.20|4.05|1.43",
+          "rqspfOdds": "2.30|3.28|2.50",
           "concedeNum": 1,
           "bfOdds": "200.0|13.00|27.00|14.00|90.00|50.00|50.00|350.0|150.0|150.0|500.0|400.0|500.0|300.0|14.00|6.80|13.00|60.00|30.00|7.00|7.00|6.50|10.50|10.50|19.00|22.00|20.00|40.00|60.00|60.00|100.0",
           "zjqOdds": "14.00|5.50|3.60|3.40|4.90|8.50|16.00|22.00",
           "bqcOdds": "9.00|17.00|23.00|11.00|6.00|4.05|35.00|17.00|2.23"
         },
         "spf": {
-          "home": 4.85,
-          "draw": 3.88,
-          "away": 1.48
+          "home": 5.2,
+          "draw": 4.05,
+          "away": 1.43
         },
         "integer_handicap": 1,
         "handicap_sp": {
-          "home": 2.2,
-          "draw": 3.35,
-          "away": 2.6
+          "home": 2.3,
+          "draw": 3.28,
+          "away": 2.5
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -799,7 +889,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:32.879326+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:43.394342+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -981,7 +1071,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -1005,6 +1095,24 @@
             "away": 1.48,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:05:57+08:00",
+            "source_time_raw": "2027-01-02 12:05:57",
+            "home": 5.1,
+            "draw": 3.95,
+            "away": 1.45,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T15:18:43+08:00",
+            "source_time_raw": "2027-01-02 15:18:43",
+            "home": 5.2,
+            "draw": 4.05,
+            "away": 1.43,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -1013,20 +1121,20 @@
         "provider_away": "马竞",
         "integer_handicap": "+1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 3,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 3,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T15:18:43+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 3,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T15:18:43+08:00",
+        "source_sp_update_age_hours": 0.4,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -1107,43 +1215,43 @@
       "away": "拉齐奥",
       "competition": "意甲",
       "kickoff_bj": "2027-01-02T22:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:34.040937+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:44.229262+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "3.20|3.60|1.82",
-          "rqspfOdds": "1.73|3.75|3.40",
+          "spfOdds": "3.60|3.85|1.66",
+          "rqspfOdds": "1.88|3.70|2.97",
           "concedeNum": 1,
-          "bfOdds": "75.00|12.00|17.00|9.00|35.00|22.00|22.00|120.0|60.00|80.00|350.0|200.0|300.0|200.0|18.00|6.50|10.50|40.00|35.00|9.00|10.00|7.00|16.00|13.00|17.00|40.00|30.00|50.00|100.0|90.00|100.0",
-          "zjqOdds": "18.00|6.20|3.95|3.50|4.60|7.00|12.50|17.00",
-          "bqcOdds": "5.00|13.00|20.00|8.00|6.50|5.20|25.00|13.00|2.95"
+          "bfOdds": "65.00|14.00|21.00|10.00|40.00|22.00|22.00|120.0|55.00|65.00|300.0|175.0|250.0|125.0|20.00|7.15|10.00|30.00|25.00|9.50|10.50|6.75|16.00|12.50|17.00|40.00|25.00|35.00|90.00|65.00|80.00",
+          "zjqOdds": "20.00|7.00|4.30|3.50|4.20|6.90|12.00|13.00",
+          "bqcOdds": "5.80|13.00|20.00|9.00|7.00|4.75|28.00|13.00|2.65"
         },
         "spf": {
-          "home": 3.2,
-          "draw": 3.6,
-          "away": 1.82
+          "home": 3.6,
+          "draw": 3.85,
+          "away": 1.66
         },
         "integer_handicap": 1,
         "handicap_sp": {
-          "home": 1.73,
-          "draw": 3.75,
-          "away": 3.4
+          "home": 1.88,
+          "draw": 3.7,
+          "away": 2.97
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          18.0,
-          6.2,
-          3.95,
-          3.5,
-          4.6,
+          20.0,
           7.0,
-          12.5,
-          17.0
+          4.3,
+          3.5,
+          4.2,
+          6.9,
+          12.0,
+          13.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:35.447085+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:45.062872+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -1325,7 +1433,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -1367,6 +1475,42 @@
             "away": 1.82,
             "source_odds_flag": "1|1|-1",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:29:59+08:00",
+            "source_time_raw": "2027-01-02 11:29:59",
+            "home": 3.33,
+            "draw": 3.65,
+            "away": 1.77,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:24:41+08:00",
+            "source_time_raw": "2027-01-02 12:24:41",
+            "home": 3.43,
+            "draw": 3.7,
+            "away": 1.73,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T14:00:22+08:00",
+            "source_time_raw": "2027-01-02 14:00:22",
+            "home": 3.52,
+            "draw": 3.75,
+            "away": 1.7,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T15:26:00+08:00",
+            "source_time_raw": "2027-01-02 15:26:00",
+            "home": 3.6,
+            "draw": 3.85,
+            "away": 1.66,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -1375,20 +1519,20 @@
         "provider_away": "拉齐奥",
         "integer_handicap": "+1",
         "source_identity_alias_used": false,
-        "source_history_count": 3,
+        "source_history_count": 7,
         "duplicate_timestamps": 0,
-        "history_count": 3,
+        "history_count": 7,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T19:54:50+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T15:26:00+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 3,
+        "history_spf_quote_count": 7,
         "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
-        "history_as_of": "2027-01-01T19:54:50+08:00",
-        "source_sp_update_age_hours": 5.86,
+        "history_as_of": "2027-01-02T15:26:00+08:00",
+        "source_sp_update_age_hours": 0.28,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -1469,27 +1613,27 @@
       "away": "威尼斯",
       "competition": "意甲",
       "kickoff_bj": "2027-01-02T22:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:36.176055+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:45.962222+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.95|3.15|3.25",
-          "rqspfOdds": "4.25|3.55|1.61",
+          "spfOdds": "1.92|3.15|3.32",
+          "rqspfOdds": "4.19|3.48|1.63",
           "concedeNum": -1,
           "bfOdds": "75.00|6.50|8.00|7.00|16.00|15.00|26.00|50.00|50.00|75.00|150.0|150.0|200.0|400.0|10.50|5.70|12.00|70.00|150.0|8.50|15.00|9.00|50.00|30.00|35.00|150.0|100.0|150.0|500.0|500.0|500.0",
           "zjqOdds": "10.50|4.40|3.25|3.60|5.80|11.00|20.00|30.00",
           "bqcOdds": "3.00|14.00|35.00|5.00|5.00|7.50|25.00|14.00|5.70"
         },
         "spf": {
-          "home": 1.95,
+          "home": 1.92,
           "draw": 3.15,
-          "away": 3.25
+          "away": 3.32
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 4.25,
-          "draw": 3.55,
-          "away": 1.61
+          "home": 4.19,
+          "draw": 3.48,
+          "away": 1.63
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -1505,7 +1649,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:37.137771+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:46.583971+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -1687,7 +1831,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 4,
         "injury_data_presence_only_not_absence_verification": true,
@@ -1711,6 +1855,15 @@
             "away": 3.25,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:48:03+08:00",
+            "source_time_raw": "2027-01-02 11:48:03",
+            "home": 1.92,
+            "draw": 3.15,
+            "away": 3.32,
+            "source_odds_flag": "-1|0|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -1719,20 +1872,20 @@
         "provider_away": "威尼斯",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 2,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 2,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T11:48:03+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T11:48:03+08:00",
+        "source_sp_update_age_hours": 3.91,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -1807,33 +1960,1801 @@
       }
     },
     {
+      "match_id": "F20270102006",
+      "jc_number": "周六006",
+      "home": "阿森纳",
+      "away": "伊普斯",
+      "competition": "英超",
+      "kickoff_bj": "2027-01-02T23:00:00+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:47.498353+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "||",
+          "rqspfOdds": "2.04|3.75|2.62",
+          "concedeNum": -2,
+          "bfOdds": "10.50|7.50|5.25|8.00|5.75|8.50|29.00|8.50|13.50|38.00|15.00|24.00|70.00|500.0|25.00|13.00|28.00|125.0|550.0|38.00|100.0|42.00|400.0|175.0|120.0|1000|650.0|550.0|1000|1000|1000",
+          "zjqOdds": "25.00|7.40|4.55|3.60|4.30|6.20|10.00|11.50",
+          "bqcOdds": "1.35|29.00|90.00|3.95|12.00|38.00|27.00|29.00|30.00"
+        },
+        "spf": null,
+        "integer_handicap": -2,
+        "handicap_sp": {
+          "home": 2.04,
+          "draw": 3.75,
+          "away": 2.62
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          25.0,
+          7.4,
+          4.55,
+          3.6,
+          4.3,
+          6.2,
+          10.0,
+          11.5
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2027-01-02T15:42:48.122949+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "20",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "80",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 5
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "0.6",
+            "awayGoalAvgCntRatio": "24.0",
+            "homeGoalAvgCnt": "1.9",
+            "homeGoalAvgCntRatio": "76.0",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.3",
+            "awayLossGoalAvgCntRatio": "59.0",
+            "homeLossGoalAvgCnt": "1.6",
+            "homeLossGoalAvgCntRatio": "41.0",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 7,
+            "awayScoreRatio": "10",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 6,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "0",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "100",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 2
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 7,
+            "awayScoreRatio": "23",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "77",
+            "homeWinGoalMatchCnt": 7,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 5
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2535382,
+              "sportteryAwayTeamId": 48,
+              "sportteryHomeTeamId": 1,
+              "sportteryMatchId": 2043847,
+              "uniformAwayTeamId": 507,
+              "uniformHomeTeamId": 1193
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 5,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20270102006",
+        "match_number": "周六006",
+        "fixture_home": "阿森纳",
+        "fixture_away": "伊普斯",
+        "source_identity_verified": true,
+        "market": "",
+        "history": [],
+        "invalid_records": 0,
+        "provider_match_number": "周六006",
+        "provider_home": "阿森纳",
+        "provider_away": "伊普斯",
+        "integer_handicap": "-2",
+        "source_identity_alias_used": false,
+        "source_history_count": 0,
+        "duplicate_timestamps": 0,
+        "history_count": 0,
+        "verified_for_model_use": false,
+        "reason": "INCOMPLETE_OR_UNVERIFIED_SOURCE_SP_HISTORY"
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": false,
+        "history_spf_quote_count": 0,
+        "spf_history_trend_status": "UNVERIFIED_OR_MISSING",
+        "history_as_of": null,
+        "source_sp_update_age_hours": null,
+        "true_prematch_snapshot": false,
+        "current_sp_vs_latest_history": "UNTESTED",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "20",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "80",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 5
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "0.6",
+            "awayGoalAvgCntRatio": "24.0",
+            "homeGoalAvgCnt": "1.9",
+            "homeGoalAvgCntRatio": "76.0",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.3",
+            "awayLossGoalAvgCntRatio": "59.0",
+            "homeLossGoalAvgCnt": "1.6",
+            "homeLossGoalAvgCntRatio": "41.0",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 7,
+            "awayScoreRatio": "10",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 6,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "0",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "100",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 2
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 7,
+            "awayScoreRatio": "23",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 1,
+            "homeScoreRatio": "77",
+            "homeWinGoalMatchCnt": 7,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20270102007",
+      "jc_number": "周六007",
+      "home": "布伦特",
+      "away": "水晶宫",
+      "competition": "英超",
+      "kickoff_bj": "2027-01-02T23:00:00+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:49.008266+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "1.41|4.15|5.30",
+          "rqspfOdds": "2.30|3.45|2.41",
+          "concedeNum": -1,
+          "bfOdds": "24.00|8.25|7.50|6.25|11.00|9.50|17.00|21.00|19.00|33.00|50.00|45.00|80.00|250.0|19.00|7.00|12.00|40.00|125.0|17.00|32.00|14.00|90.00|40.00|40.00|350.0|125.0|125.0|750.0|500.0|500.0",
+          "zjqOdds": "19.00|6.50|4.00|3.45|4.50|7.00|12.00|17.00",
+          "bqcOdds": "2.08|16.00|35.00|4.15|7.00|12.00|20.00|16.00|9.70"
+        },
+        "spf": {
+          "home": 1.41,
+          "draw": 4.15,
+          "away": 5.3
+        },
+        "integer_handicap": -1,
+        "handicap_sp": {
+          "home": 2.3,
+          "draw": 3.45,
+          "away": 2.41
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          19.0,
+          6.5,
+          4.0,
+          3.45,
+          4.5,
+          7.0,
+          12.0,
+          17.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2027-01-02T15:42:49.917655+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 6,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 6,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "40",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.6",
+            "awayGoalAvgCntRatio": "47.1",
+            "homeGoalAvgCnt": "1.8",
+            "homeGoalAvgCntRatio": "52.9",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.7",
+            "awayLossGoalAvgCntRatio": "65.4",
+            "homeLossGoalAvgCnt": "0.9",
+            "homeLossGoalAvgCntRatio": "34.6",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "43",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "27",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 5
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "23",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2535381,
+              "sportteryAwayTeamId": 8,
+              "sportteryHomeTeamId": 69,
+              "sportteryMatchId": 2043848,
+              "uniformAwayTeamId": 25,
+              "uniformHomeTeamId": 421
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20270102007",
+        "match_number": "周六007",
+        "fixture_home": "布伦特",
+        "fixture_away": "水晶宫",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+            "source_time_raw": "2027-01-02 09:33:48",
+            "home": 1.46,
+            "draw": 4.0,
+            "away": 4.9,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:40:47+08:00",
+            "source_time_raw": "2027-01-02 12:40:47",
+            "home": 1.43,
+            "draw": 4.1,
+            "away": 5.1,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:36:47+08:00",
+            "source_time_raw": "2027-01-02 13:36:47",
+            "home": 1.41,
+            "draw": 4.15,
+            "away": 5.3,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周六007",
+        "provider_home": "布伦特",
+        "provider_away": "水晶宫",
+        "integer_handicap": "-1",
+        "source_identity_alias_used": false,
+        "source_history_count": 3,
+        "duplicate_timestamps": 0,
+        "history_count": 3,
+        "earliest_source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T13:36:47+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 3,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T13:36:47+08:00",
+        "source_sp_update_age_hours": 2.1,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 6,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 6,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "40",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.6",
+            "awayGoalAvgCntRatio": "47.1",
+            "homeGoalAvgCnt": "1.8",
+            "homeGoalAvgCntRatio": "52.9",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.7",
+            "awayLossGoalAvgCntRatio": "65.4",
+            "homeLossGoalAvgCnt": "0.9",
+            "homeLossGoalAvgCntRatio": "34.6",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "43",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 1,
+            "awayScoreRatio": "27",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 1,
+            "totalLegCnt": 5
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "23",
+            "awayWinGoalMatchCnt": 1,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20270102008",
+      "jc_number": "周六008",
+      "home": "桑德兰",
+      "away": "赫尔城",
+      "competition": "英超",
+      "kickoff_bj": "2027-01-02T23:00:00+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:50.793629+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "1.87|2.92|3.82",
+          "rqspfOdds": "4.02|3.35|1.69",
+          "concedeNum": -1,
+          "bfOdds": "100.0|5.25|7.00|7.50|17.00|16.50|30.00|48.00|48.00|90.00|150.0|125.0|250.0|500.0|6.75|5.25|14.00|90.00|300.0|9.00|20.00|12.00|60.00|35.00|45.00|250.0|150.0|200.0|750.0|500.0|600.0",
+          "zjqOdds": "6.75|3.70|3.00|3.95|7.20|16.00|34.00|52.00",
+          "bqcOdds": "3.20|15.00|30.00|4.35|4.10|8.50|23.00|15.00|7.10"
+        },
+        "spf": {
+          "home": 1.87,
+          "draw": 2.92,
+          "away": 3.82
+        },
+        "integer_handicap": -1,
+        "handicap_sp": {
+          "home": 4.02,
+          "draw": 3.35,
+          "away": 1.69
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          6.75,
+          3.7,
+          3.0,
+          3.95,
+          7.2,
+          16.0,
+          34.0,
+          52.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2027-01-02T15:42:51.621131+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.4",
+            "awayGoalAvgCntRatio": "60.9",
+            "homeGoalAvgCnt": "0.9",
+            "homeGoalAvgCntRatio": "39.1",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.4",
+            "awayLossGoalAvgCntRatio": "48.3",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "51.7",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "50",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "30",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2535374,
+              "sportteryAwayTeamId": 76,
+              "sportteryHomeTeamId": 60,
+              "sportteryMatchId": 2043849,
+              "uniformAwayTeamId": 446,
+              "uniformHomeTeamId": 409
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20270102008",
+        "match_number": "周六008",
+        "fixture_home": "桑德兰",
+        "fixture_away": "赫尔城",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+            "source_time_raw": "2027-01-02 09:33:48",
+            "home": 1.84,
+            "draw": 3.0,
+            "away": 3.82,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:13:59+08:00",
+            "source_time_raw": "2027-01-02 13:13:59",
+            "home": 1.87,
+            "draw": 2.92,
+            "away": 3.82,
+            "source_odds_flag": "1|-1|0",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周六008",
+        "provider_home": "桑德兰",
+        "provider_away": "赫尔城",
+        "integer_handicap": "-1",
+        "source_identity_alias_used": false,
+        "source_history_count": 2,
+        "duplicate_timestamps": 0,
+        "history_count": 2,
+        "earliest_source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T13:13:59+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T13:13:59+08:00",
+        "source_sp_update_age_hours": 2.48,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.4",
+            "awayGoalAvgCntRatio": "60.9",
+            "homeGoalAvgCnt": "0.9",
+            "homeGoalAvgCntRatio": "39.1",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.4",
+            "awayLossGoalAvgCntRatio": "48.3",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "51.7",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "50",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "30",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 4,
+            "awayScoreRatio": "40",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "50",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20270102009",
+      "jc_number": "周六009",
+      "home": "利物浦",
+      "away": "考文垂",
+      "competition": "英超",
+      "kickoff_bj": "2027-01-02T23:00:00+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:52.449159+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "1.12|6.60|10.50",
+          "rqspfOdds": "2.30|3.93|2.22",
+          "concedeNum": -2,
+          "bfOdds": "8.50|10.50|7.25|7.50|7.75|8.00|17.00|11.00|11.50|25.00|18.00|20.00|45.00|300.0|33.00|12.50|18.00|50.00|200.0|33.00|80.00|28.00|250.0|90.00|65.00|650.0|250.0|200.0|1000|850.0|750.0",
+          "zjqOdds": "33.00|9.50|5.30|3.80|4.15|5.50|8.00|8.50",
+          "bqcOdds": "1.45|24.00|70.00|4.20|12.00|24.00|20.00|24.00|19.00"
+        },
+        "spf": {
+          "home": 1.12,
+          "draw": 6.6,
+          "away": 10.5
+        },
+        "integer_handicap": -2,
+        "handicap_sp": {
+          "home": 2.3,
+          "draw": 3.93,
+          "away": 2.22
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          33.0,
+          9.5,
+          5.3,
+          3.8,
+          4.15,
+          5.5,
+          8.0,
+          8.5
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2027-01-02T15:42:53.271609+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 0
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.3",
+            "awayGoalAvgCntRatio": "40.6",
+            "homeGoalAvgCnt": "1.9",
+            "homeGoalAvgCntRatio": "59.4",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.5",
+            "awayLossGoalAvgCntRatio": "65.8",
+            "homeLossGoalAvgCnt": "1.3",
+            "homeLossGoalAvgCntRatio": "34.2",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 6,
+            "awayScoreRatio": "33",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 0
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 6,
+            "awayScoreRatio": "27",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "67",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 0
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2535377,
+              "sportteryAwayTeamId": 44,
+              "sportteryHomeTeamId": 11,
+              "sportteryMatchId": 2043850,
+              "uniformAwayTeamId": 450,
+              "uniformHomeTeamId": 361
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 0,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20270102009",
+        "match_number": "周六009",
+        "fixture_home": "利物浦",
+        "fixture_away": "考文垂",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+            "source_time_raw": "2027-01-02 09:33:48",
+            "home": 1.14,
+            "draw": 6.35,
+            "away": 9.5,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:47:19+08:00",
+            "source_time_raw": "2027-01-02 11:47:19",
+            "home": 1.13,
+            "draw": 6.5,
+            "away": 10.0,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:17:48+08:00",
+            "source_time_raw": "2027-01-02 12:17:48",
+            "home": 1.12,
+            "draw": 6.6,
+            "away": 10.5,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周六009",
+        "provider_home": "利物浦",
+        "provider_away": "考文垂",
+        "integer_handicap": "-2",
+        "source_identity_alias_used": false,
+        "source_history_count": 3,
+        "duplicate_timestamps": 0,
+        "history_count": 3,
+        "earliest_source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T12:17:48+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 3,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T12:17:48+08:00",
+        "source_sp_update_age_hours": 3.42,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 0
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "1.3",
+            "awayGoalAvgCntRatio": "40.6",
+            "homeGoalAvgCnt": "1.9",
+            "homeGoalAvgCntRatio": "59.4",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "2.5",
+            "awayLossGoalAvgCntRatio": "65.8",
+            "homeLossGoalAvgCnt": "1.3",
+            "homeLossGoalAvgCntRatio": "34.2",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 6,
+            "awayScoreRatio": "33",
+            "awayWinGoalMatchCnt": 3,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "60",
+            "homeWinGoalMatchCnt": 5,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 0,
+            "awayLossGoalMatchCnt": 0,
+            "awayScoreRatio": "",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 0,
+            "homeLossGoalMatchCnt": 0,
+            "homeScoreRatio": "",
+            "homeWinGoalMatchCnt": 0,
+            "totalLegCnt": 0
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 6,
+            "awayScoreRatio": "27",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "67",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
+      "match_id": "F20270102010",
+      "jc_number": "周六010",
+      "home": "诺丁汉",
+      "away": "富勒姆",
+      "competition": "英超",
+      "kickoff_bj": "2027-01-02T23:00:00+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:53.947168+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "1.71|3.30|3.97",
+          "rqspfOdds": "3.35|3.30|1.86",
+          "concedeNum": -1,
+          "bfOdds": "60.00|6.50|8.00|6.50|15.00|13.00|25.00|35.00|32.00|65.00|120.0|100.0|150.0|400.0|10.50|5.75|12.00|60.00|175.0|10.50|19.00|10.50|55.00|30.00|40.00|200.0|100.0|150.0|650.0|500.0|500.0",
+          "zjqOdds": "10.50|4.50|3.05|3.60|5.90|11.50|22.00|34.00",
+          "bqcOdds": "2.85|14.00|30.00|4.35|5.25|8.40|22.00|14.00|7.00"
+        },
+        "spf": {
+          "home": 1.71,
+          "draw": 3.3,
+          "away": 3.97
+        },
+        "integer_handicap": -1,
+        "handicap_sp": {
+          "home": 3.35,
+          "draw": 3.3,
+          "away": 1.86
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          10.5,
+          4.5,
+          3.05,
+          3.6,
+          5.9,
+          11.5,
+          22.0,
+          34.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2027-01-02T15:42:54.782471+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "73",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 7,
+            "homeScoreRatio": "23",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "0.8",
+            "awayGoalAvgCntRatio": "38.1",
+            "homeGoalAvgCnt": "1.3",
+            "homeGoalAvgCntRatio": "61.9",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.9",
+            "awayLossGoalAvgCntRatio": "55.9",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "44.1",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 5,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "17",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "67",
+            "awayWinGoalMatchCnt": 6,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 6,
+            "homeScoreRatio": "27",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 5,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 10
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2535375,
+              "sportteryAwayTeamId": 10,
+              "sportteryHomeTeamId": 52,
+              "sportteryMatchId": 2043851,
+              "uniformAwayTeamId": 24,
+              "uniformHomeTeamId": 505
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 10,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20270102010",
+        "match_number": "周六010",
+        "fixture_home": "诺丁汉",
+        "fixture_away": "富勒姆",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+            "source_time_raw": "2027-01-02 09:33:48",
+            "home": 1.8,
+            "draw": 3.2,
+            "away": 3.7,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:15:41+08:00",
+            "source_time_raw": "2027-01-02 12:15:41",
+            "home": 1.75,
+            "draw": 3.25,
+            "away": 3.85,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:59:17+08:00",
+            "source_time_raw": "2027-01-02 12:59:17",
+            "home": 1.71,
+            "draw": 3.3,
+            "away": 3.97,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周六010",
+        "provider_home": "诺丁汉",
+        "provider_away": "富勒姆",
+        "integer_handicap": "-1",
+        "source_identity_alias_used": false,
+        "source_history_count": 3,
+        "duplicate_timestamps": 0,
+        "history_count": 3,
+        "earliest_source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T12:59:17+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 3,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T12:59:17+08:00",
+        "source_sp_update_age_hours": 2.73,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 1,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "73",
+            "awayWinGoalMatchCnt": 7,
+            "homeDrawMatchCnt": 1,
+            "homeLossGoalMatchCnt": 7,
+            "homeScoreRatio": "23",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "0.8",
+            "awayGoalAvgCntRatio": "38.1",
+            "homeGoalAvgCnt": "1.3",
+            "homeGoalAvgCntRatio": "61.9",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.9",
+            "awayLossGoalAvgCntRatio": "55.9",
+            "homeLossGoalAvgCnt": "1.5",
+            "homeLossGoalAvgCntRatio": "44.1",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 5,
+            "awayLossGoalMatchCnt": 5,
+            "awayScoreRatio": "17",
+            "awayWinGoalMatchCnt": 0,
+            "homeDrawMatchCnt": 4,
+            "homeLossGoalMatchCnt": 3,
+            "homeScoreRatio": "43",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "67",
+            "awayWinGoalMatchCnt": 6,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 6,
+            "homeScoreRatio": "27",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 10
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 5,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "37",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "47",
+            "homeWinGoalMatchCnt": 4,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
       "match_id": "F20270102011",
       "jc_number": "周六011",
       "home": "莱万特",
       "away": "巴伦西亚",
       "competition": "西甲",
       "kickoff_bj": "2027-01-02T23:15:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:37.910434+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:55.446219+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "2.38|3.00|2.60",
-          "rqspfOdds": "5.40|4.00|1.42",
+          "spfOdds": "2.50|2.88|2.55",
+          "rqspfOdds": "5.73|4.25|1.37",
           "concedeNum": -1,
           "bfOdds": "90.00|7.20|10.50|7.75|25.00|20.00|29.00|75.00|60.00|75.00|250.0|200.0|200.0|350.0|10.50|5.20|12.00|50.00|100.0|7.50|12.00|8.00|28.00|22.00|30.00|90.00|75.00|100.0|350.0|300.0|350.0",
           "zjqOdds": "10.50|4.35|3.10|3.60|6.00|11.00|24.00|35.00",
-          "bqcOdds": "4.15|14.00|28.00|5.50|4.50|6.00|25.00|14.00|4.50"
+          "bqcOdds": "4.20|14.00|28.00|5.70|4.50|5.80|25.00|14.00|4.40"
         },
         "spf": {
-          "home": 2.38,
-          "draw": 3.0,
-          "away": 2.6
+          "home": 2.5,
+          "draw": 2.88,
+          "away": 2.55
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 5.4,
-          "draw": 4.0,
-          "away": 1.42
+          "home": 5.73,
+          "draw": 4.25,
+          "away": 1.37
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -1849,7 +3770,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:39.341987+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:56.524776+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 4,
@@ -2031,7 +3952,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -2055,6 +3976,24 @@
             "away": 2.6,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:20:20+08:00",
+            "source_time_raw": "2027-01-02 12:20:20",
+            "home": 2.45,
+            "draw": 2.95,
+            "away": 2.55,
+            "source_odds_flag": "1|-1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:25:40+08:00",
+            "source_time_raw": "2027-01-02 13:25:40",
+            "home": 2.5,
+            "draw": 2.88,
+            "away": 2.55,
+            "source_odds_flag": "1|-1|0",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -2063,20 +4002,20 @@
         "provider_away": "巴伦西亚",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 3,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 3,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T13:25:40+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 3,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T13:25:40+08:00",
+        "source_sp_update_age_hours": 2.29,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -2157,27 +4096,27 @@
       "away": "马赛",
       "competition": "法甲",
       "kickoff_bj": "2027-01-03T00:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:40.071580+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:57.199163+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "2.61|3.30|2.21",
-          "rqspfOdds": "1.48|4.10|4.55",
+          "spfOdds": "2.76|3.40|2.07",
+          "rqspfOdds": "1.55|4.00|4.10",
           "concedeNum": 1,
-          "bfOdds": "70.00|9.50|14.00|8.00|30.00|19.00|23.00|75.00|50.00|60.00|300.0|200.0|200.0|250.0|14.00|6.00|10.50|45.00|60.00|8.75|11.50|7.25|23.00|16.00|21.00|60.00|40.00|50.00|175.0|120.0|175.0",
+          "bfOdds": "70.00|10.50|15.00|8.75|32.00|19.00|23.00|75.00|50.00|60.00|300.0|200.0|200.0|250.0|14.00|6.00|10.50|45.00|60.00|8.75|11.00|7.00|20.00|15.00|20.00|60.00|35.00|45.00|175.0|120.0|175.0",
           "zjqOdds": "14.00|5.50|3.65|3.40|4.90|8.40|15.00|23.00",
-          "bqcOdds": "4.20|14.00|26.00|6.00|5.40|5.60|29.00|14.00|3.70"
+          "bqcOdds": "4.25|14.00|26.00|6.50|5.40|5.40|29.00|14.00|3.60"
         },
         "spf": {
-          "home": 2.61,
-          "draw": 3.3,
-          "away": 2.21
+          "home": 2.76,
+          "draw": 3.4,
+          "away": 2.07
         },
         "integer_handicap": 1,
         "handicap_sp": {
-          "home": 1.48,
-          "draw": 4.1,
-          "away": 4.55
+          "home": 1.55,
+          "draw": 4.0,
+          "away": 4.1
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -2193,7 +4132,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:41.244459+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:57.828450+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 1,
@@ -2375,7 +4314,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -2399,6 +4338,33 @@
             "away": 2.21,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:10:15+08:00",
+            "source_time_raw": "2027-01-02 11:10:15",
+            "home": 2.65,
+            "draw": 3.3,
+            "away": 2.18,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:08:35+08:00",
+            "source_time_raw": "2027-01-02 12:08:35",
+            "home": 2.71,
+            "draw": 3.35,
+            "away": 2.12,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:58:54+08:00",
+            "source_time_raw": "2027-01-02 13:58:54",
+            "home": 2.76,
+            "draw": 3.4,
+            "away": 2.07,
+            "source_odds_flag": "1|1|-1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -2407,20 +4373,20 @@
         "provider_away": "马赛",
         "integer_handicap": "+1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 4,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 4,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T13:58:54+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 4,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T13:58:54+08:00",
+        "source_sp_update_age_hours": 1.73,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -2501,43 +4467,43 @@
       "away": "弗洛西诺",
       "competition": "意甲",
       "kickoff_bj": "2027-01-03T01:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:41.977895+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:42:58.494205+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.34|5.05|5.15",
-          "rqspfOdds": "1.95|4.00|2.66",
+          "spfOdds": "1.27|5.50|5.88",
+          "rqspfOdds": "1.78|4.20|2.95",
           "concedeNum": -1,
-          "bfOdds": "8.00|16.00|11.00|7.50|13.00|9.50|11.00|19.00|13.00|19.00|30.00|25.00|35.00|90.00|50.00|11.50|12.00|27.00|55.00|30.00|55.00|15.00|90.00|35.00|24.00|350.0|100.0|80.00|550.0|400.0|250.0",
-          "zjqOdds": "50.00|13.00|6.60|4.40|4.20|4.70|6.50|5.75",
-          "bqcOdds": "1.90|16.00|32.00|4.40|10.50|15.00|16.00|16.00|8.50"
+          "bfOdds": "6.50|20.00|14.00|8.50|13.00|9.00|10.50|18.00|12.00|16.00|30.00|20.00|28.00|65.00|55.00|14.50|11.00|24.00|45.00|45.00|60.00|19.00|100.0|38.00|24.00|350.0|100.0|75.00|550.0|300.0|200.0",
+          "zjqOdds": "55.00|15.00|7.00|4.65|4.20|4.70|6.20|5.00",
+          "bqcOdds": "1.75|17.00|32.00|4.45|12.50|16.50|16.00|17.00|9.50"
         },
         "spf": {
-          "home": 1.34,
-          "draw": 5.05,
-          "away": 5.15
+          "home": 1.27,
+          "draw": 5.5,
+          "away": 5.88
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 1.95,
-          "draw": 4.0,
-          "away": 2.66
+          "home": 1.78,
+          "draw": 4.2,
+          "away": 2.95
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          50.0,
-          13.0,
-          6.6,
-          4.4,
+          55.0,
+          15.0,
+          7.0,
+          4.65,
           4.2,
           4.7,
-          6.5,
-          5.75
+          6.2,
+          5.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:42.711715+08:00",
+        "retrieved_at_bj": "2027-01-02T15:42:59.128508+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 0,
@@ -2719,7 +4685,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 7,
         "injury_data_presence_only_not_absence_verification": true,
@@ -2743,6 +4709,33 @@
             "away": 5.15,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T10:08:15+08:00",
+            "source_time_raw": "2027-01-02 10:08:15",
+            "home": 1.31,
+            "draw": 5.3,
+            "away": 5.33,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:31:04+08:00",
+            "source_time_raw": "2027-01-02 12:31:04",
+            "home": 1.29,
+            "draw": 5.4,
+            "away": 5.6,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T15:11:12+08:00",
+            "source_time_raw": "2027-01-02 15:11:12",
+            "home": 1.27,
+            "draw": 5.5,
+            "away": 5.88,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -2751,20 +4744,20 @@
         "provider_away": "弗洛西诺",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 4,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 4,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T15:11:12+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 4,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T15:11:12+08:00",
+        "source_sp_update_age_hours": 0.53,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -2839,41 +4832,421 @@
       }
     },
     {
+      "match_id": "F20270102014",
+      "jc_number": "周六014",
+      "home": "伯恩茅斯",
+      "away": "维拉",
+      "competition": "英超",
+      "kickoff_bj": "2027-01-03T01:30:00+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:00.006043+08:00",
+      "collection_phase": "PRE_KICKOFF",
+      "source_market": {
+        "raw": {
+          "spfOdds": "2.18|3.30|2.65",
+          "rqspfOdds": "4.28|4.10|1.51",
+          "concedeNum": -1,
+          "bfOdds": "35.00|10.50|12.50|7.00|20.00|12.00|17.00|55.00|30.00|40.00|120.0|80.00|100.0|125.0|18.00|6.50|9.50|33.00|50.00|12.50|17.00|9.00|37.00|19.00|21.00|90.00|50.00|60.00|300.0|150.0|175.0",
+          "zjqOdds": "18.00|6.50|3.80|3.45|4.50|7.50|13.00|17.00",
+          "bqcOdds": "3.35|12.50|24.00|5.40|6.25|6.85|19.00|12.50|4.75"
+        },
+        "spf": {
+          "home": 2.18,
+          "draw": 3.3,
+          "away": 2.65
+        },
+        "integer_handicap": -1,
+        "handicap_sp": {
+          "home": 4.28,
+          "draw": 4.1,
+          "away": 1.51
+        },
+        "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
+        "goal_totals": [
+          18.0,
+          6.5,
+          3.8,
+          3.45,
+          4.5,
+          7.5,
+          13.0,
+          17.0
+        ]
+      },
+      "detail": {
+        "business_status": 200,
+        "retrieved_at_bj": "2027-01-02T15:43:00.850889+08:00",
+        "raw_football_fields": {
+          "last": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "56",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "33",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 9
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "2.0",
+            "awayGoalAvgCntRatio": "62.5",
+            "homeGoalAvgCnt": "1.2",
+            "homeGoalAvgCntRatio": "37.5",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.3",
+            "awayLossGoalAvgCntRatio": "43.3",
+            "homeLossGoalAvgCnt": "1.7",
+            "homeLossGoalAvgCntRatio": "56.7",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "37",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "38",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "52",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 7
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "67",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "third_party_prediction_fields_excluded": [
+          "bqcyc",
+          "dxyc",
+          "matchAnalysis",
+          "poissonDistributionStr",
+          "sfyc",
+          "spfyc",
+          "zjqyc"
+        ],
+        "feature_coverage": {
+          "historyDataStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "matchList",
+              "statistics"
+            ],
+            "history_match_count": 9
+          },
+          "matchFeatureStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 16,
+            "keys": [
+              "awayTeamId",
+              "awayTeamShortName",
+              "eachHomeAway",
+              "eachSameHomeAway",
+              "goalAvg",
+              "homeTeamId",
+              "homeTeamShortName",
+              "last",
+              "lossGoalAvg",
+              "matchId",
+              "sameHomeAway",
+              "sportteryAwayTeamId",
+              "sportteryHomeTeamId",
+              "sportteryMatchId",
+              "uniformAwayTeamId",
+              "uniformHomeTeamId"
+            ],
+            "numeric_leaves": {
+              "awayTeamId": 0,
+              "homeTeamId": 0,
+              "matchId": 2535383,
+              "sportteryAwayTeamId": 2,
+              "sportteryHomeTeamId": 67,
+              "sportteryMatchId": 2043855,
+              "uniformAwayTeamId": 6,
+              "uniformHomeTeamId": 295
+            },
+            "metric_shapes": {
+              "eachHomeAway": {
+                "type": "dict",
+                "length": 9
+              },
+              "goalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "last": {
+                "type": "dict",
+                "length": 9
+              },
+              "lossGoalAvg": {
+                "type": "dict",
+                "length": 5
+              },
+              "sameHomeAway": {
+                "type": "dict",
+                "length": 9
+              }
+            }
+          },
+          "injurySuspensionStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 2,
+            "keys": [
+              "away",
+              "home"
+            ],
+            "injury_counts": {
+              "away": 5,
+              "home": 5
+            }
+          },
+          "matchTableStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 9,
+            "keys": [
+              "awayTables",
+              "gmLeagueId",
+              "homeTables",
+              "leagueShortName",
+              "phaseId",
+              "seasonId",
+              "seasonName",
+              "tournamentId",
+              "uniformLeagueId"
+            ]
+          },
+          "matchTableDetailStr": {
+            "present": true,
+            "type": "str",
+            "parsed_type": "dict",
+            "item_count": 3,
+            "keys": [
+              "awayTables",
+              "homeTables",
+              "totalTables"
+            ]
+          }
+        },
+        "status": "SOURCE_DETAIL_AVAILABLE",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
+        "raw_features_are_provider_reported_not_independently_verified": true,
+        "h2h_record_count": 9,
+        "injury_data_presence_only_not_absence_verification": true,
+        "independent_model_1x2_probability": null
+      },
+      "spf_history": {
+        "source_status": 200,
+        "source_business_message": "成功",
+        "match_id": "F20270102014",
+        "match_number": "周六014",
+        "fixture_home": "伯恩茅斯",
+        "fixture_away": "维拉",
+        "source_identity_verified": true,
+        "market": "spf",
+        "history": [
+          {
+            "source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+            "source_time_raw": "2027-01-02 09:33:48",
+            "home": 2.02,
+            "draw": 3.4,
+            "away": 2.86,
+            "source_odds_flag": "0|0|0",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:43:17+08:00",
+            "source_time_raw": "2027-01-02 11:43:17",
+            "home": 2.07,
+            "draw": 3.34,
+            "away": 2.8,
+            "source_odds_flag": "1|-1|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:13:06+08:00",
+            "source_time_raw": "2027-01-02 12:13:06",
+            "home": 2.1,
+            "draw": 3.34,
+            "away": 2.75,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T13:31:54+08:00",
+            "source_time_raw": "2027-01-02 13:31:54",
+            "home": 2.14,
+            "draw": 3.34,
+            "away": 2.68,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T15:15:17+08:00",
+            "source_time_raw": "2027-01-02 15:15:17",
+            "home": 2.18,
+            "draw": 3.3,
+            "away": 2.65,
+            "source_odds_flag": "1|-1|-1",
+            "provider_num": ""
+          }
+        ],
+        "invalid_records": 0,
+        "provider_match_number": "周六014",
+        "provider_home": "伯恩茅斯",
+        "provider_away": "维拉",
+        "integer_handicap": "-1",
+        "source_identity_alias_used": false,
+        "source_history_count": 5,
+        "duplicate_timestamps": 0,
+        "history_count": 5,
+        "earliest_source_updated_at_bj": "2027-01-02T09:33:48+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T15:15:17+08:00",
+        "verified_for_model_use": true
+      },
+      "data_quality": {
+        "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
+        "history_spf_valid": true,
+        "history_spf_quote_count": 5,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T15:15:17+08:00",
+        "source_sp_update_age_hours": 0.46,
+        "true_prematch_snapshot": true,
+        "current_sp_vs_latest_history": "MATCH",
+        "market_officially_verified": false,
+        "probability_model_calibrated": false
+      },
+      "model_features": {
+        "usable_as_third_party_research_inputs": {
+          "last": {
+            "awayDrawMatchCnt": 3,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "56",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 3,
+            "homeLossGoalMatchCnt": 4,
+            "homeScoreRatio": "33",
+            "homeWinGoalMatchCnt": 2,
+            "totalLegCnt": 9
+          },
+          "goalAvg": {
+            "awayGoalAvgCnt": "2.0",
+            "awayGoalAvgCntRatio": "62.5",
+            "homeGoalAvgCnt": "1.2",
+            "homeGoalAvgCntRatio": "37.5",
+            "totalLegCnt": 10
+          },
+          "lossGoalAvg": {
+            "awayLossGoalAvgCnt": "1.3",
+            "awayLossGoalAvgCntRatio": "43.3",
+            "homeLossGoalAvgCnt": "1.7",
+            "homeLossGoalAvgCntRatio": "56.7",
+            "totalLegCnt": 10
+          },
+          "eachHomeAway": {
+            "awayDrawMatchCnt": 4,
+            "awayLossGoalMatchCnt": 2,
+            "awayScoreRatio": "53",
+            "awayWinGoalMatchCnt": 4,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 5,
+            "homeScoreRatio": "37",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 10
+          },
+          "sameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "38",
+            "awayWinGoalMatchCnt": 2,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "52",
+            "homeWinGoalMatchCnt": 3,
+            "totalLegCnt": 7
+          },
+          "eachSameHomeAway": {
+            "awayDrawMatchCnt": 2,
+            "awayLossGoalMatchCnt": 3,
+            "awayScoreRatio": "57",
+            "awayWinGoalMatchCnt": 5,
+            "homeDrawMatchCnt": 2,
+            "homeLossGoalMatchCnt": 2,
+            "homeScoreRatio": "67",
+            "homeWinGoalMatchCnt": 6,
+            "totalLegCnt": 10
+          }
+        },
+        "prematch_independent_feature_validation": "NOT_COMPLETED",
+        "vendor_prediction_outputs_excluded": true,
+        "independent_1x2_prediction": null,
+        "independent_handicap_prediction": null,
+        "calibrated_ev": null
+      }
+    },
+    {
       "match_id": "F20270102015",
       "jc_number": "周六015",
       "home": "皇家社会",
       "away": "奥萨苏纳",
       "competition": "西甲",
       "kickoff_bj": "2027-01-03T01:30:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:43.820314+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:01.521817+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.48|4.00|4.68",
-          "rqspfOdds": "2.50|3.45|2.23",
+          "spfOdds": "1.47|4.05|4.72",
+          "rqspfOdds": "2.48|3.38|2.27",
           "concedeNum": -1,
-          "bfOdds": "28.00|7.75|7.75|6.50|11.00|11.00|17.00|23.00|20.00|35.00|60.00|50.00|90.00|300.0|18.00|7.00|12.00|40.00|100.0|15.00|26.00|13.00|75.00|35.00|30.00|300.0|150.0|150.0|500.0|400.0|400.0",
-          "zjqOdds": "18.00|6.25|3.95|3.40|4.55|7.25|13.00|18.00",
+          "bfOdds": "28.00|7.75|7.75|6.50|11.00|10.00|16.00|23.00|20.00|32.00|60.00|50.00|90.00|300.0|18.00|7.25|12.00|40.00|100.0|16.00|26.00|13.50|75.00|37.00|32.00|300.0|150.0|150.0|500.0|400.0|400.0",
+          "zjqOdds": "18.00|6.50|4.10|3.30|4.40|7.25|13.00|18.00",
           "bqcOdds": "2.25|16.00|37.00|4.20|6.40|11.00|21.00|16.00|8.00"
         },
         "spf": {
-          "home": 1.48,
-          "draw": 4.0,
-          "away": 4.68
+          "home": 1.47,
+          "draw": 4.05,
+          "away": 4.72
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 2.5,
-          "draw": 3.45,
-          "away": 2.23
+          "home": 2.48,
+          "draw": 3.38,
+          "away": 2.27
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
           18.0,
-          6.25,
-          3.95,
-          3.4,
-          4.55,
+          6.5,
+          4.1,
+          3.3,
+          4.4,
           7.25,
           13.0,
           18.0
@@ -2881,7 +5254,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:44.755218+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:02.353019+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 1,
@@ -3063,7 +5436,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -3087,6 +5460,15 @@
             "away": 4.68,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:03:16+08:00",
+            "source_time_raw": "2027-01-02 12:03:16",
+            "home": 1.47,
+            "draw": 4.05,
+            "away": 4.72,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -3095,20 +5477,20 @@
         "provider_away": "奥萨苏纳",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 2,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 2,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T12:03:16+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T12:03:16+08:00",
+        "source_sp_update_age_hours": 3.66,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -3189,43 +5571,43 @@
       "away": "AC米兰",
       "competition": "意甲",
       "kickoff_bj": "2027-01-03T03:45:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:45.865585+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:03.026631+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "4.32|3.75|1.56",
-          "rqspfOdds": "2.03|3.50|2.77",
+          "spfOdds": "4.23|3.65|1.59",
+          "rqspfOdds": "1.98|3.40|2.95",
           "concedeNum": 1,
-          "bfOdds": "150.0|12.00|24.00|11.00|60.00|35.00|35.00|200.0|150.0|150.0|600.0|500.0|500.0|350.0|15.00|6.70|12.50|60.00|35.00|7.00|7.50|6.50|12.00|11.00|19.00|26.00|25.00|50.00|75.00|60.00|100.0",
-          "zjqOdds": "15.00|5.25|3.65|3.50|5.00|8.25|14.50|21.00",
-          "bqcOdds": "7.50|15.00|20.00|10.00|6.00|4.50|32.00|15.00|2.40"
+          "bfOdds": "150.0|12.00|24.00|11.00|60.00|35.00|35.00|200.0|150.0|125.0|600.0|500.0|400.0|300.0|15.00|6.70|12.50|60.00|35.00|7.00|7.65|6.50|12.00|11.00|19.00|26.00|25.00|50.00|75.00|60.00|100.0",
+          "zjqOdds": "15.00|5.25|3.40|3.45|5.20|8.75|16.00|23.00",
+          "bqcOdds": "7.50|15.00|20.00|10.00|6.00|4.30|32.00|15.00|2.46"
         },
         "spf": {
-          "home": 4.32,
-          "draw": 3.75,
-          "away": 1.56
+          "home": 4.23,
+          "draw": 3.65,
+          "away": 1.59
         },
         "integer_handicap": 1,
         "handicap_sp": {
-          "home": 2.03,
-          "draw": 3.5,
-          "away": 2.77
+          "home": 1.98,
+          "draw": 3.4,
+          "away": 2.95
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
           15.0,
           5.25,
-          3.65,
-          3.5,
-          5.0,
-          8.25,
-          14.5,
-          21.0
+          3.4,
+          3.45,
+          5.2,
+          8.75,
+          16.0,
+          23.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:46.825117+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:03.855257+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 1,
@@ -3407,7 +5789,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -3431,6 +5813,24 @@
             "away": 1.56,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T12:54:05+08:00",
+            "source_time_raw": "2027-01-02 12:54:05",
+            "home": 4.23,
+            "draw": 3.7,
+            "away": 1.58,
+            "source_odds_flag": "-1|-1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T15:36:15+08:00",
+            "source_time_raw": "2027-01-02 15:36:15",
+            "home": 4.23,
+            "draw": 3.65,
+            "away": 1.59,
+            "source_odds_flag": "0|-1|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -3439,20 +5839,20 @@
         "provider_away": "AC米兰",
         "integer_handicap": "+1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 3,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 3,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T15:36:15+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 3,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T15:36:15+08:00",
+        "source_sp_update_age_hours": 0.11,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -3533,39 +5933,39 @@
       "away": "巴塞罗那",
       "competition": "西甲",
       "kickoff_bj": "2027-01-03T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:47.943780+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:04.537488+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
           "spfOdds": "||",
-          "rqspfOdds": "2.56|4.25|1.95",
+          "rqspfOdds": "2.60|4.05|1.97",
           "concedeNum": 2,
-          "bfOdds": "300.0|50.00|100.0|40.00|300.0|100.0|75.00|500.0|400.0|300.0|700.0|700.0|600.0|300.0|38.00|15.00|22.00|70.00|6.00|12.00|7.50|9.00|7.00|8.75|19.00|8.75|10.50|25.00|14.00|17.00|45.00",
-          "zjqOdds": "38.00|11.50|5.90|4.05|4.05|5.10|7.50|6.80",
-          "bqcOdds": "25.00|30.00|21.00|35.00|14.00|4.25|90.00|30.00|1.33"
+          "bfOdds": "300.0|50.00|100.0|40.00|300.0|100.0|75.00|500.0|400.0|300.0|700.0|700.0|600.0|300.0|42.00|15.00|22.00|70.00|6.00|13.00|7.65|9.00|7.00|8.75|19.00|8.50|10.50|24.00|14.00|16.00|40.00",
+          "zjqOdds": "42.00|12.00|6.00|4.20|4.05|5.10|7.25|6.20",
+          "bqcOdds": "22.00|28.00|21.00|32.00|14.00|4.25|90.00|28.00|1.35"
         },
         "spf": null,
         "integer_handicap": 2,
         "handicap_sp": {
-          "home": 2.56,
-          "draw": 4.25,
-          "away": 1.95
+          "home": 2.6,
+          "draw": 4.05,
+          "away": 1.97
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          38.0,
-          11.5,
-          5.9,
-          4.05,
+          42.0,
+          12.0,
+          6.0,
+          4.2,
           4.05,
           5.1,
-          7.5,
-          6.8
+          7.25,
+          6.2
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:48.893827+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:05.376554+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 3,
@@ -3747,7 +6147,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -3862,7 +6262,7 @@
       "away": "昂热",
       "competition": "法甲",
       "kickoff_bj": "2027-01-03T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:49.977461+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:06.062850+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
@@ -3898,7 +6298,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:50.706261+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:06.688363+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 4,
@@ -4080,7 +6480,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -4125,7 +6525,7 @@
         "history_spf_quote_count": 1,
         "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
         "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "source_sp_update_age_hours": 30.27,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -4206,27 +6606,27 @@
       "away": "雷恩",
       "competition": "法甲",
       "kickoff_bj": "2027-01-03T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:51.962126+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:07.358962+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "3.33|3.65|1.77",
-          "rqspfOdds": "1.78|3.75|3.22",
+          "spfOdds": "3.45|3.65|1.74",
+          "rqspfOdds": "1.83|3.70|3.10",
           "concedeNum": 1,
           "bfOdds": "65.00|13.00|20.00|9.50|50.00|23.00|25.00|120.0|60.00|70.00|350.0|200.0|250.0|150.0|19.00|7.25|10.00|32.00|29.00|9.50|10.00|7.00|16.00|11.50|16.00|36.00|25.00|35.00|100.0|65.00|80.00",
           "zjqOdds": "19.00|6.50|4.10|3.50|4.40|7.10|12.00|15.00",
           "bqcOdds": "5.50|13.50|21.00|8.00|6.40|4.90|30.00|13.50|2.80"
         },
         "spf": {
-          "home": 3.33,
+          "home": 3.45,
           "draw": 3.65,
-          "away": 1.77
+          "away": 1.74
         },
         "integer_handicap": 1,
         "handicap_sp": {
-          "home": 1.78,
-          "draw": 3.75,
-          "away": 3.22
+          "home": 1.83,
+          "draw": 3.7,
+          "away": 3.1
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -4242,7 +6642,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:52.667795+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:07.979512+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 4,
@@ -4424,7 +6824,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -4448,6 +6848,15 @@
             "away": 1.77,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T10:47:43+08:00",
+            "source_time_raw": "2027-01-02 10:47:43",
+            "home": 3.45,
+            "draw": 3.65,
+            "away": 1.74,
+            "source_odds_flag": "1|0|-1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -4456,20 +6865,20 @@
         "provider_away": "雷恩",
         "integer_handicap": "+1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 2,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 2,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T10:47:43+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T10:47:43+08:00",
+        "source_sp_update_age_hours": 4.92,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -4550,27 +6959,27 @@
       "away": "欧塞尔",
       "competition": "法甲",
       "kickoff_bj": "2027-01-03T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:53.453373+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:08.662133+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.59|3.30|4.82",
-          "rqspfOdds": "3.02|3.20|2.02",
+          "spfOdds": "1.52|3.45|5.22",
+          "rqspfOdds": "2.82|3.15|2.14",
           "concedeNum": -1,
-          "bfOdds": "70.00|5.30|6.50|6.75|12.00|13.00|28.00|29.00|30.00|60.00|90.00|100.0|175.0|500.0|9.00|6.00|15.00|80.00|300.0|10.50|25.00|13.00|75.00|45.00|50.00|300.0|200.0|200.0|800.0|700.0|700.0",
+          "bfOdds": "65.00|5.30|6.50|6.50|11.50|12.00|26.00|29.00|28.00|55.00|90.00|100.0|150.0|500.0|9.00|6.25|15.50|80.00|300.0|11.50|25.00|14.50|75.00|45.00|50.00|300.0|200.0|200.0|800.0|700.0|700.0",
           "zjqOdds": "9.00|4.25|3.20|3.60|6.25|12.00|22.00|35.00",
-          "bqcOdds": "2.45|17.00|50.00|4.00|5.00|10.00|27.00|17.00|8.25"
+          "bqcOdds": "2.25|18.00|50.00|3.85|5.30|11.50|27.00|18.00|9.40"
         },
         "spf": {
-          "home": 1.59,
-          "draw": 3.3,
-          "away": 4.82
+          "home": 1.52,
+          "draw": 3.45,
+          "away": 5.22
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 3.02,
-          "draw": 3.2,
-          "away": 2.02
+          "home": 2.82,
+          "draw": 3.15,
+          "away": 2.14
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -4586,7 +6995,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:54.247511+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:09.288962+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 4,
@@ -4768,7 +7177,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -4792,6 +7201,24 @@
             "away": 4.82,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T10:49:24+08:00",
+            "source_time_raw": "2027-01-02 10:49:24",
+            "home": 1.56,
+            "draw": 3.4,
+            "away": 4.9,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:51:27+08:00",
+            "source_time_raw": "2027-01-02 11:51:27",
+            "home": 1.52,
+            "draw": 3.45,
+            "away": 5.22,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -4800,20 +7227,20 @@
         "provider_away": "欧塞尔",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 3,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 3,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T11:51:27+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.33,
+        "history_spf_quote_count": 3,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T11:51:27+08:00",
+        "source_sp_update_age_hours": 3.86,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -4894,27 +7321,27 @@
       "away": "尼斯",
       "competition": "法甲",
       "kickoff_bj": "2027-01-03T04:00:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:55.424760+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:09.959694+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
-          "spfOdds": "1.72|3.55|3.62",
-          "rqspfOdds": "3.17|3.60|1.83",
+          "spfOdds": "1.70|3.60|3.67",
+          "rqspfOdds": "3.15|3.45|1.88",
           "concedeNum": -1,
           "bfOdds": "35.00|8.00|9.00|6.75|15.00|11.50|18.00|32.00|26.00|45.00|90.00|70.00|90.00|200.0|15.00|6.50|10.50|40.00|80.00|13.00|21.00|10.50|50.00|27.00|29.00|150.0|80.00|90.00|450.0|300.0|300.0",
           "zjqOdds": "15.00|5.80|3.85|3.40|4.70|8.00|14.00|19.00",
           "bqcOdds": "2.70|14.50|34.00|4.60|6.00|8.50|22.00|14.50|5.90"
         },
         "spf": {
-          "home": 1.72,
-          "draw": 3.55,
-          "away": 3.62
+          "home": 1.7,
+          "draw": 3.6,
+          "away": 3.67
         },
         "integer_handicap": -1,
         "handicap_sp": {
-          "home": 3.17,
-          "draw": 3.6,
-          "away": 1.83
+          "home": 3.15,
+          "draw": 3.45,
+          "away": 1.88
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
@@ -4930,7 +7357,7 @@
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:56.130509+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:10.604927+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 3,
@@ -5112,7 +7539,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -5136,6 +7563,15 @@
             "away": 3.62,
             "source_odds_flag": "0|0|0",
             "provider_num": ""
+          },
+          {
+            "source_updated_at_bj": "2027-01-02T11:49:25+08:00",
+            "source_time_raw": "2027-01-02 11:49:25",
+            "home": 1.7,
+            "draw": 3.6,
+            "away": 3.67,
+            "source_odds_flag": "-1|1|1",
+            "provider_num": ""
           }
         ],
         "invalid_records": 0,
@@ -5144,20 +7580,20 @@
         "provider_away": "尼斯",
         "integer_handicap": "-1",
         "source_identity_alias_used": false,
-        "source_history_count": 1,
+        "source_history_count": 2,
         "duplicate_timestamps": 0,
-        "history_count": 1,
+        "history_count": 2,
         "earliest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
-        "latest_source_updated_at_bj": "2027-01-01T09:26:49+08:00",
+        "latest_source_updated_at_bj": "2027-01-02T11:49:25+08:00",
         "verified_for_model_use": true
       },
       "data_quality": {
         "identity": "DATE_BOUND_ID_WITH_PROVIDER_TEAMS",
         "history_spf_valid": true,
-        "history_spf_quote_count": 1,
-        "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
-        "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.34,
+        "history_spf_quote_count": 2,
+        "spf_history_trend_status": "MULTI_SNAPSHOT_PRICE_CHANGE",
+        "history_as_of": "2027-01-02T11:49:25+08:00",
+        "source_sp_update_age_hours": 3.9,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -5238,15 +7674,15 @@
       "away": "圣克拉拉",
       "competition": "葡超",
       "kickoff_bj": "2027-01-03T04:30:00+08:00",
-      "snapshot_captured_at_bj": "2027-01-02T01:46:56.867856+08:00",
+      "snapshot_captured_at_bj": "2027-01-02T15:43:11.277526+08:00",
       "collection_phase": "PRE_KICKOFF",
       "source_market": {
         "raw": {
           "spfOdds": "1.19|5.20|9.50",
           "rqspfOdds": "1.74|3.65|3.45",
           "concedeNum": -1,
-          "bfOdds": "18.00|6.30|5.60|6.75|7.00|9.00|25.00|11.00|16.00|50.00|24.00|35.00|120.0|650.0|17.00|8.50|21.00|120.0|550.0|22.00|65.00|23.00|250.0|100.0|100.0|750.0|550.0|550.0|1000|1000|1000",
-          "zjqOdds": "17.00|5.80|3.90|3.45|4.70|7.25|14.00|19.00",
+          "bfOdds": "18.00|7.20|6.20|6.75|7.40|9.00|22.00|11.50|16.00|40.00|25.00|32.00|80.00|350.0|19.00|8.75|16.50|65.00|300.0|22.00|60.00|23.00|150.0|75.00|60.00|450.0|250.0|250.0|700.0|700.0|700.0",
+          "zjqOdds": "19.00|6.55|4.05|3.45|4.60|6.90|12.00|15.00",
           "bqcOdds": "1.65|22.00|70.00|3.70|8.00|21.00|25.00|22.00|17.00"
         },
         "spf": {
@@ -5262,19 +7698,19 @@
         },
         "handicap_status": "THIRD_PARTY_REPORTED_NEEDS_OFFICIAL_CONFIRMATION",
         "goal_totals": [
-          17.0,
-          5.8,
-          3.9,
+          19.0,
+          6.55,
+          4.05,
           3.45,
-          4.7,
-          7.25,
-          14.0,
-          19.0
+          4.6,
+          6.9,
+          12.0,
+          15.0
         ]
       },
       "detail": {
         "business_status": 200,
-        "retrieved_at_bj": "2027-01-02T01:46:57.976840+08:00",
+        "retrieved_at_bj": "2027-01-02T15:43:11.917312+08:00",
         "raw_football_fields": {
           "last": {
             "awayDrawMatchCnt": 2,
@@ -5456,7 +7892,7 @@
           }
         },
         "status": "SOURCE_DETAIL_AVAILABLE",
-        "provider_update_time_raw": "2027-01-02 01:33:00",
+        "provider_update_time_raw": "2027-01-02 15:33:00",
         "raw_features_are_provider_reported_not_independently_verified": true,
         "h2h_record_count": 10,
         "injury_data_presence_only_not_absence_verification": true,
@@ -5501,7 +7937,7 @@
         "history_spf_quote_count": 1,
         "spf_history_trend_status": "SINGLE_SNAPSHOT_NO_TREND",
         "history_as_of": "2027-01-01T09:26:49+08:00",
-        "source_sp_update_age_hours": 16.34,
+        "source_sp_update_age_hours": 30.27,
         "true_prematch_snapshot": true,
         "current_sp_vs_latest_history": "MATCH",
         "market_officially_verified": false,
@@ -5577,31 +8013,31 @@
     }
   ],
   "coverage": {
-    "fixture_ids": 16,
-    "matches_evaluated": 16,
-    "current_spf_prices": 15,
-    "current_handicap_prices": 16,
-    "reported_handicap_numbers": 16,
-    "detail_objects": 16,
-    "historical_spf_matches_verified": 15,
-    "historical_spf_rows": 19,
-    "historical_spf_single_snapshot_matches": 13,
-    "historical_spf_multi_snapshot_matches": 2,
-    "historical_spf_price_change_matches": 2,
-    "current_spf_matches_latest_history": 15,
+    "fixture_ids": 22,
+    "matches_evaluated": 22,
+    "current_spf_prices": 20,
+    "current_handicap_prices": 22,
+    "reported_handicap_numbers": 22,
+    "detail_objects": 22,
+    "historical_spf_matches_verified": 20,
+    "historical_spf_rows": 67,
+    "historical_spf_single_snapshot_matches": 2,
+    "historical_spf_multi_snapshot_matches": 18,
+    "historical_spf_price_change_matches": 18,
+    "current_spf_matches_latest_history": 20,
     "current_spf_divergence_or_lag": 0,
-    "source_sp_timestamp_missing": 1,
-    "source_sp_without_update_over_12h": 13,
-    "source_sp_without_update_over_24h": 0,
-    "captured_before_kickoff": 16,
+    "source_sp_timestamp_missing": 2,
+    "source_sp_without_update_over_12h": 2,
+    "source_sp_without_update_over_24h": 2,
+    "captured_before_kickoff": 22,
     "captured_after_kickoff": 0,
-    "prematch_verified_history_snapshots": 15,
+    "prematch_verified_history_snapshots": 20,
     "third_party_handicap_historical_rows": 0,
     "verified_official_jc_sp_matches": 0
   },
   "quality_gate": "PARTIAL_RESEARCH_DATA",
   "fixture_pool_integrity": "COMPLETE",
-  "collection_finished_at_bj": "2027-01-02T01:46:58.785293+08:00",
+  "collection_finished_at_bj": "2027-01-02T15:43:12.585127+08:00",
   "odds_trend_gate": "PARTIAL_MULTI_SNAPSHOT_COVERAGE",
   "betting_gate": "BLOCKED_REQUIRES_OFFICIAL_SP_INDEPENDENT_PROBABILITIES_AND_EV",
   "known_gaps": [
